@@ -18,7 +18,7 @@
 					)
 				)
 			)
-			(property "Value" ""
+			(property "Value" "74HC4067PW,118"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -39,7 +39,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/74HC_HCT4067.pdf"
+			(property "Datasheet" "${KIPRJMOD}/../datasheets/MULTIPLEXER_DS_74HC4067PW,118.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -51,6 +51,39 @@
 				)
 			)
 			(property "Description" "Nexperia 74HC4067PW 16-channel analog multiplexer/demultiplexer, VCC 2-10 V, TSSOP-24 (SOT355-1)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C179326"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "74HC4067PW,118"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Nexperia"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -553,7 +586,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${KIPRJMOD}/../datasheets/MCU_DS_HPM5361ICB1.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2528,7 +2561,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2539,7 +2572,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Linear Hall sensor, 2 mV/Gs, 50% VCC quiescent output, SOT23-3L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2689,7 +2722,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${KIPRJMOD}/../datasheets/EFUSE_DS_TPS2553DRVR.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2700,7 +2733,40 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "TI TPS2553 current-limited power-distribution switch (eFuse): active-high EN, auto-retry, FAULT open-drain, adjustable limit, WSON-6 DRV"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C138719"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TPS2553DRVR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2894,7 +2960,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/product-detail/C2843544.html"
+			(property "Datasheet" "${KIPRJMOD}/../datasheets/TSENSOR_DS_M601Z.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3374,7 +3440,7 @@
 					(justify left)
 				)
 			)
-			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpd4e05u06.pdf"
+			(property "Datasheet" "${KIPRJMOD}/../datasheets/ESD_DS_TPD4E05U06DQAR.pdf"
 				(at 1.905 -13.97 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3395,6 +3461,42 @@
 					(font
 						(size 1.27 1.27)
 					)
+				)
+			)
+			(property "LCSC" "C138714"
+				(at 1.905 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "MPN" "TPD4E05U06DQAR"
+				(at 1.905 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Manufacturer" "Texas Instruments"
+				(at 1.905 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
 				)
 			)
 			(property "ki_keywords" "ESD protection USB 3.0"
@@ -4645,7 +4747,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv759p.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/LDO_DS_TLV75901PDRVR.pdf"
 			(at 0 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)

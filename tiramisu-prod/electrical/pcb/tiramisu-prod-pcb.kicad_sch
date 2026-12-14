@@ -3,7 +3,7 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "bd2a675c-ae05-474a-93e7-edcce2196b8c")
-	(paper "A4")
+	(paper "A1")
 	(title_block
 		(title "Tiramisu")
 		(date "2026-11-21")
@@ -110,6 +110,19 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 189.23 128.905)
+		(end 274.32 154.94)
+		(stroke
+			(width 0)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "814000d2-5799-4b87-ad75-7922c1703e14")
+	)
 	(text "TIRAMISU"
 		(exclude_from_sim no)
 		(at 39.116 24.384 0)
@@ -124,6 +137,20 @@
 			)
 		)
 		(uuid "2104c6ec-ca77-42dd-b9f3-6d518cdb70dc")
+	)
+	(text "Mounting Holes"
+		(exclude_from_sim no)
+		(at 228.854 126.238 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.81 3.81)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify right)
+		)
+		(uuid "a8cb8b58-0db2-4d3e-9846-f323d10c297d")
 	)
 	(wire
 		(pts
@@ -879,6 +906,708 @@
 			)
 		)
 	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 265.43 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "01a5ae6c-0d9e-417e-8769-ea5f00f66819")
+		(property "Reference" "H5"
+			(at 267.97 135.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 267.97 137.795 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
+			(at 265.43 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 265.43 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; bottom middle (4.25, -66.25)"
+			(at 265.43 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "tiramisu-prod-pcb"
+				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
+					(reference "H5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 212.09 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "34c490f9-c35e-4b33-971a-6a94db61560f")
+		(property "Reference" "H2"
+			(at 214.63 135.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 214.63 137.795 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
+			(at 212.09 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; corner (+91.5, -66.25)"
+			(at 212.09 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "tiramisu-prod-pcb"
+				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 194.31 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3e2a7869-8a40-494e-a27f-8ec0fc00d2f4")
+		(property "Reference" "H1"
+			(at 196.85 135.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 196.85 137.795 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
+			(at 194.31 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; corner (-87.5, -66.25)"
+			(at 194.31 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "tiramisu-prod-pcb"
+				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
+					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 247.65 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "3f74fcd6-8758-4fd0-aaea-ae6cb72e3ff7")
+		(property "Reference" "H9"
+			(at 250.19 145.415 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M2"
+			(at 250.19 147.955 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "tiramisu-footprints:MountingHole_2.2mm_M2_NPTH_KeepOut5mm"
+			(at 247.65 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; centre support, cell centre (4.25, -8.5)"
+			(at 247.65 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "tiramisu-prod-pcb"
+				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
+					(reference "H9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 229.87 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "987576e2-5089-4443-a125-25f4d8856651")
+		(property "Reference" "H8"
+			(at 232.41 145.415 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 232.41 147.955 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
+			(at 229.87 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; right middle (+91.5, -8.5)"
+			(at 229.87 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "tiramisu-prod-pcb"
+				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
+					(reference "H8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 194.31 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "b4bbfd79-172c-4e8c-9293-d250b4fec557")
+		(property "Reference" "H6"
+			(at 196.85 145.415 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 196.85 147.955 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
+			(at 194.31 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 194.31 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; top middle (4.25, +81.75), beside USB-C"
+			(at 194.31 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "tiramisu-prod-pcb"
+				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
+					(reference "H6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 229.87 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "c7b23dec-b8fb-4c0a-94b1-9bbc9345651c")
+		(property "Reference" "H3"
+			(at 232.41 135.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 232.41 137.795 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
+			(at 229.87 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 229.87 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; corner (-87.5, +81.75)"
+			(at 229.87 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "tiramisu-prod-pcb"
+				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
+					(reference "H3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 247.65 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "e5a7ab0d-d494-4ff5-a673-59308cdfc759")
+		(property "Reference" "H4"
+			(at 250.19 135.255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 250.19 137.795 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
+			(at 247.65 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; corner (+91.5, +81.75)"
+			(at 247.65 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "tiramisu-prod-pcb"
+				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
+					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 212.09 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f5d75383-31c9-486e-8725-1d3da2f6fdb0")
+		(property "Reference" "H7"
+			(at 214.63 145.415 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "M3"
+			(at 214.63 147.955 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
+			(at 212.09 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 212.09 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; left middle (-87.5, -8.5)"
+			(at 212.09 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "tiramisu-prod-pcb"
+				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
+					(reference "H7")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(sheet
 		(at 19.05 90.17)
 		(size 50.8 63.5)
@@ -1579,723 +2308,582 @@
 			)
 		)
 	)
+	(text "Layout and Routing Notes"
+		(exclude_from_sim no)
+		(at 296 18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 3.81 3.81)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "99a86556-c1d5-4e6b-aa0d-0105c45f64a7")
+	)
+	(text "Summary of tiramisu-prod/context/layout-context.md (review\n2026-11-26). That file is the source of truth and holds the reasons\nand sources: change it first, then this note. OPEN = decision still\nneeded before the step it gates."
+		(exclude_from_sim no)
+		(at 296 23.81 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "816c6ec7-030a-43ac-a6bd-7a0ef5823811")
+	)
+	(text "0. Conventions"
+		(exclude_from_sim no)
+		(at 296 34.59 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "a7f7c9d1-d11e-496c-9d97-270388405818")
+	)
+	(text "*	Coordinates mm, top view (sensor side up), origin on the centre\n	sensor column, +y toward strip and USB, +x right; die plane z 0;\n	\"(est.)\" marks unmeasured figures.\n*	Board state: tiramisu-prod-pcb.kicad_pcb is empty with no stack-up;\n	first enter the stack-up (§1, Board Setup > Board Stackup), then\n	Update PCB from Schematic (1,268 symbols + H1–H9 = 1,277\n	footprints).\n*	\"n mm from a die\": in-plane (ignore z), from the die (SOT-23\n	footprint origin = Hall element) to the nearest point of the part's\n	body; used by the §5 and H9 (§2) limits and the §13 capacitor\n	script; USB-C shell \"beyond the last sensor row\": along y from the\n	top-row dies at y +46.75 to the nearest point of the shell.\n*	\"≤n mm from pin P\" (ADC filter, crystal, TVS D1) and U19 ≤5 mm from\n	J1: routed track length from P's pad to the part's nearest pad,\n	counting through series parts (100 Ω, R341); also caps the in-plane\n	distance.\n*	Tenth temperature sensor ≤2 mm from LDO-A's pad: in-plane, sensor\n	body to pad edge; pogo pad grid and spacing: centre to centre."
+		(exclude_from_sim no)
+		(at 296 37.876 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "c035ea2e-3e6c-41f7-85eb-e6b0f6d21dec")
+	)
+	(text "1. Fabrication and stack-up"
+		(exclude_from_sim no)
+		(at 296 77.286 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "c806eb68-2b41-49b6-aef0-153705452004")
+	)
+	(text "*	JLC 4-layer JLC04161H-3313, 1.6 mm ±10 % (1.44–1.76 mm), ENIG; at\n	order select JLC04161H-3313 explicitly (not the default\n	JLC04161H-7628) and turn impedance control on (±10 %).\n*	Build: prepreg 3313 εr 4.1, core εr 4.6, mask εr 3.8 (1.2 mil ≈0.03\n	mm over substrate, 0.6 mil over traces); L1 35 µm / 0.0994 mm\n	prepreg / L2 15 µm / 1.265 mm core / L3 15 µm / 0.0994 mm prepreg /\n	L4 35 µm (1 oz outside, 0.5 oz inside); keep the 0.5 oz inner\n	copper (§4 POWER widths assume 15 µm).\n*	KiCad: before Update PCB, Board Setup > Board Stackup: 4 copper\n	layers, enter this build, copper finish ENIG.\n*	Six layers only if the trial route of the bottom sensor row, the\n	right-hand groups and the sixteenth Z fails: signal / GND / signal\n	/ power+signal / GND / signal, one GND net.\n*	L1 = F.Cu, L2 = In1.Cu (3V3A comb, strip islands), L3 = In2.Cu\n	(solid GND), L4 = B.Cu; \"on L4\" = footprint flipped to B.Cu; use\n	these names in every .kicad_dru condition, zone and rule area;\n	never swap In1.Cu and In2.Cu.\n*	Copper to Edge.Cuts ≥0.5 mm on every layer incl. L2 comb, GND\n	strips, pours and L3 plane; keep DRC min_copper_edge_clearance 0.5\n	(error), never lower it to JLC's minimum (≥0.2 mm routed, ≥0.4 mm\n	V-cut).\n*	Edge tolerance ±0.2 mm routed, ±0.4 mm V-cut; top (USB-C) edge\n	routed, never V-cut, no JLC 5 mm rail on it (only 0.46 mm from\n	Edge.Cuts at J1 footprint y +3.19 to body front +3.65); check rail\n	placement on the order; J1 shell pads reach footprint y +1.93, 1.26\n	mm inside the edge (pass)."
+		(exclude_from_sim no)
+		(at 296 80.572 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "9db34989-dad4-42bc-ba7b-8ad833c4093b")
+	)
+	(text "2. Outline, regions and mechanics"
+		(exclude_from_sim no)
+		(at 296 136.342 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "651c55d2-9679-4bb7-b7ef-f796f3d70211")
+	)
+	(text "*	pcbnew is y-down, this file y-up: before typing any coordinate set\n	Preferences → PCB Editor → Origins & Axes to \"Display origin: grid\n	origin\" and \"Y axis: increases up\", grid origin and drill/place\n	origin on (0, 0), then type values as written; the .kicad_pcb file\n	and Python API stay y-down, so scripts (lattice, sensor_map.csv)\n	write x_kicad = x_origin + x, y_kicad = y_origin − y.\n*	Fab-layer origin cross with +x/+y arrows at (0, 0); after placement\n	check H3, H4, H6 and J1 on the strip side and the wider margin on\n	the right (else mirrored).\n*	Outline ≈189 × 158 mm (x −92.5…+96.5, y −71.25…+86.75) with present\n	borders; 40 mm strip (MCU, regulators, USB) along the top edge;\n	usable pen area x ±69.5, y −47.75…+39.25; enclosure sets the outer\n	shape, so size the board for cost alone.\n*	Smallest outline the hole keep-outs allow (not adopted): 178.5 ×\n	158 mm, x −86.5…+92.0, H1/H3/H7 at x −81.5, H2/H4/H8 at x +87.0;\n	bottom edge already within ≈1 mm of its minimum; top edge waits for\n	strip placement.\n*	Single board, never a panel; order remark: JLC 5 mm rails on the\n	two 158 mm (±x) edges only (≈199 × 158 mm); no rail, mouse bite or\n	V-cut on the +y edge (J1 face 0.49 mm past Edge.Cuts); no mouse\n	bites near J1 or the holes (H1/H3/H7 and H2/H4/H8 keep-outs end 1.5\n	mm from the ±x edges); board needs no fiducials (add any via\n	schematic first, §15); rails removed by JLC's panel-removal service\n	or a saw, never snapped by hand.\n*	Edge clearances (est.): part bodies ≥1.0 mm from the edge except\n	J1; MLCC within ≈5 mm (est.) of a rail edge: long axis parallel to\n	it; 1206 (§8): centre ≥5 mm from J1, board edges and holes, long\n	axis parallel to the nearest edge.\n*	Enclosure (§11): no steel, magnets or aluminium plate within 25 mm\n	of the dies; nylon or bare brass hardware.\n*	SW1 (BOOT1, U1 pin 18 / PA03), SW2 (BUTTON, U1 pin 82 / PA26),\n	XUNPU TS-1088-AR02016: behind plastic actuators so no switch metal\n	or terminal is touchable; R32 / R338 (1 kΩ) right at the switch;\n	C42 / C601 (22 nF) at U1 pin 18 / 82, each on its own GND via; TP9\n	(§10) joins the SW1 / R32 node on the switch side of R32; footprint\n	has no cover-plate GND pad (ESD path unverified).\n*	J1 (HRO TYPE-C-31-M-12, …_HRO2020) on L4: Edge.Cuts on the\n	Dwgs.User line at footprint y +3.19, never ahead of +3.65; D+/D− on\n	the pair's own layer, no vias (§9); receptacle axis ≈1.6 mm below\n	L4, face ≈0.5 mm proud; case opening centred on the receptacle\n	axis, sized for the plug overmold, ≈13 × 7 mm (est.).\n*	Top side (L1) under the glass: SC4702 (SOT23-3L ≤1.25 mm) tops 1.02\n	mm under glass (glass underside ≈2.0–2.3 mm above board); every\n	other L1 part ≤1.0 mm (M601Z ≤0.60 mm, 0201/0402); 0805 and 1206 on\n	L4; nothing under the glass >1.5 mm (H9 M2 head 1.3 mm ok);\n	3D/glass check with custom SOT23-3L model (1.6 mm body, ≤1.25 mm\n	tall).\n*	L4 tallest: J1 3.26 mm, switches 2.0 mm, 1206 ≈1.6 mm (est.); case\n	floor clears them; case gaps ≈4.0 mm below, 4.5 mm above (else\n	re-run thermal model G); pogo block (§10) pockets for every L4 part\n	inside it, J1 above all; record the die-to-desk distance the case\n	gives.\n*	Holes, 9 NPTH: M3 Ø3.2\n	(tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm) H1\n	(−87.5, −66.25), H2 (+91.5, −66.25), H3 (−87.5, +81.75), H4 (+91.5,\n	+81.75), H5 (4.25, −66.25), H6 (4.25, +81.75), H7 (−87.5, −8.5), H8\n	(+91.5, −8.5); H9 (4.25, −8.5) cell centre, M2 Ø2.2\n	(tiramisu-footprints:MountingHole_2.2mm_M2_NPTH_KeepOut5mm).\n*	H3, H4 stay at the corners; move H6 to one side of J1, ≤15 mm\n	(est.); the other side also needs a hole ≤15 mm (est.); write the\n	chosen refs and positions in the hole table; J1 plug forces:\n	insertion 0.5–2.0 kgf, removal 0.8–2.0 kgf (≈5–20 N).\n*	OPEN: hole on J1's other side: (a) the nearer corner hole if the\n	strip layout puts J1 that close to H3 or H4; or (b) a tenth M3 hole\n	H10 (add its symbol on the root sheet, then Update PCB).\n*	Keep-outs in the footprints, all copper layers (no tracks, vias,\n	pads, pours or other footprints): Ø7 mm M3 (Ø8 with ISO 7089\n	washer), Ø5 mm M2; courtyards both sides Ø7.5 mm M3 / Ø5.5 mm M2.\n*	Hardware nylon or acetal: M3 pan heads into unplated-brass heat-set\n	inserts at the edge holes; H9 M2 nylon cheese head (Ø3.8 × 1.3 mm)\n	into a plastic post (≤Ø4 mm) or nylon nut; nothing metal under the\n	array.\n*	M3 pan heads on L1 (F.Fab Ø5.6 mm; B.Fab Ø6 mm = case boss; ≤2.4 mm\n	tall, est.) exceed the glass gap: glass outline ≥0.5 mm (est.)\n	short of each head circle, Ø6.6 mm clear round H1–H8; fix it with\n	the final outline (§14).\n*	OPEN: glass reaching further: a case lid that clears the heads, or\n	those screws inserted from L4.\n*	H9 cell: 1 kΩ, 22 nF, 100 nF in three of the four axis arms toward\n	the edge midpoints, outside the Ø5 keep-out and Ø5.5 courtyard (r\n	2.75 mm, both sides), ≥4.0 mm from dies at max body (0402 1.05 ×\n	0.55, 0201 0.70 × 0.40 mm); 0201 1 kΩ / 100 nF radial r 3.45–3.99\n	mm or tangential r 3.10–3.16 mm; radial parts exactly on axis and\n	exactly radial (≈0.05 mm lateral tolerance, est.); nothing on\n	diagonals; check with the 4 mm script (§13) and courtyard DRC.\n*	OPEN (§14): H9's 22 nF 0402 fits nowhere at max body: (a) a\n	neighbouring cell's keep-in on the same Y*_RAW run, as its one\n	extra 0402 (§5); (b) accept the nominal 1.00 × 0.50 mm body, radial\n	r 3.66–3.99 mm; (c) change H9's position or keep-out.\n*	Flatness: nine case bosses coplanar ≤0.1 mm (est.), glass carried\n	by the case, never on board parts; in the strip match a large L4\n	pour with an L1 GND pour stitched to L3 (est.); measure bow/twist\n	on arrival before screwing down; after assembly re-check the glass\n	gap at the array corners.\n*	Rig datum (§10): H1 primary (round pin, origin of the 2.54 mm\n	test-pad grid), H4 secondary (diamond/slotted, rotation only);\n	dimension grid and probes from H1 alone (H1→H4 (179.0, 148.0) is\n	off-grid); pins ≤Ø3.10 mm, non-magnetic brass or PEEK (§11), board\n	pushed against them in one direction; re-derive offset and grid if\n	the outline moves H1 or H4."
+		(exclude_from_sim no)
+		(at 296 139.628 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "8bd1212b-6ca9-4624-beee-6ccc1d8b49ac")
+	)
+	(text "3. Layer use"
+		(exclude_from_sim no)
+		(at 296 346.728 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "be0a0762-3ac7-4f33-9f0f-42565b2e5d74")
+	)
+	(text "*	\"The array\" = lattice box + one pitch 8.5 mm (est.): x −85…+85, y\n	−63.75…+55.25, holding all dies, cell centres (x −72.25…+80.75, y\n	−59.5…+42.5) and muxes; strip pours start at y +55.25; side and\n	bottom margins lie between the box and the edge.\n*	L1: 247 Hall sensors in one orientation; nine array temperature\n	sensors, their 1-Wire and 3V3D feed (§5); S-bus trunk (§7); no\n	pours inside the array; parts ≤1.0 mm.\n*	L1 S-bus inside the array: only along y, in a tine gap over its L2\n	GND strip; x runs in the strip (unavoidable x run in the array:\n	§7).\n*	Strip L1 references L2: crystal, USB, JTAG TCK, UART,\n	TIMING/SYNC/SOLVER_BUSY, INJ PWM and LED drive never cross an L2\n	GND / 3V3D or 1V2 island / 3V3A spine boundary on L1, route on L4\n	over L3; if unavoidable, 100 nF 0201/0402 island (or spine) to GND\n	within ≈1 mm (est.) of the crossing; exempt: DC nets (3V3D tree,\n	§5) and 1-WIRE0–9, crossing the spine on L1 at 90°; S-bus follows\n	§7.\n*	L2 3V3A comb: spine in the strip ≥3 mm wide, spanning all 19 tines\n	(x −76.5…+76.5), fed once near x ≈ 0 from the 3V3A star point (§8),\n	by a POWER-class trunk if the star 10 µF is not right there; 19\n	tines ≈1–2 mm, ≥1.0 mm after anti-pads (POWER, §4), centred on each\n	column x.\n*	Tines join only at the spine; far ends never joined by bar, pour or\n	trace.\n*	Tine vias (3V3A only, 0.20/0.45, tented, never in a pad, §4): one\n	per Hall VDD (pin 1) under the body centred between the pad rows,\n	L4 trace to the cell-centre 100 nF; if a mux covers the sensor's L4\n	side, the 100 nF gets its own tine via outside the mux footprint\n	(§5); keep the VDD via → 100 nF → GND via loop short.\n*	Per mux one tine via for VCC pin 24 and the 3V3A ends of its 1 µF +\n	100 nF, by a ≥0.25 mm L4 stub from pin 24 past the caps' 3V3A pads\n	(§4, §5); 3V3A tops of U17's dividers R228 (VHALF) and R226\n	(BOARD_ID) also via to a tine.\n*	All other vias (sensor OUT/GND, cell RC GND, mux GND and signal,\n	S-bus, 1-Wire, 3V3D) in tine gaps, anti-pad fully clear (0.45 mm\n	via + 0.20 mm clearance = 0.85 mm hole, est.): centre ≥0.93 mm from\n	column x beside a 1.0 mm tine, ≥1.43 mm beside 2.0 mm; never via\n	M601Z or their 100 nF (3V3D) to a tine; OUT (pin 2) and GND (pin 3)\n	vias beyond the pads' outer ends, away from the column centreline.\n*	Sensor OUT: short from its via to the cell-centre 1 kΩ (≈6–9 mm,\n	est., §4), no other part or branch; 22 nF only after the 1 kΩ (COUT\n	≤470 pF); each mux fed only from its tine, no second 3V3A trace\n	from the strip (§11).\n*	L2 GND strips only under L1 S-bus runs, never a fill: centred, ≥0.4\n	mm past each outer trace edge (≈2.0–2.5 mm under the 1.143 mm\n	five-track trunk at 0.127 / 0.127, ≈1.0 mm under one track); rest\n	of each ≈6.5–7.5 mm gap empty on L2; L1 1-Wire and 3V3D tree need\n	no strip (they reference L3).\n*	Stitch each strip to L3 at its strip-side end, beside every S-bus\n	layer-change via (§7) and ≥1 per cell (≤8.5 mm, est.), off the L4\n	cell-centre parts; where H9's Ø5 keep-out (x 1.75…6.75 around y\n	−8.5) cuts a strip, stitch both pieces at the cut.\n*	Strip L2 = GND with islands at U1 (LQFP-100 on L4, no exposed pad):\n	1V2 island under the body inside the pad ring, one via per VDD_SOC\n	pin (7, 17, 20, 44, 57, 69, 83, 94) just inside the ring next to\n	its 100 nF; core-LDO trunk on L4, via up, never on L2 through the\n	3V3D island or the GND at pins 36–75.\n*	3V3D island outside the ring along pins 1–35 and 76–100 (VIO_B00 9,\n	15, 85, 96; RESETN 26; VPMC 31), joined to LDO-D's output; L2 GND\n	outside the ring along pins 36–75 (ADC corner: VIO_ADC 42/55 on\n	3V3A via R17, PB00–PB15, VREFL 64, VREFH 65, VANA 67; USBVBUS 68;\n	VPLL 71 fed from 3V3D through R33 by an L4 trace; USB 72/73;\n	crystal 74/75) and under J1, D2, U19, FL1, Y1, C23, C24, R341 (§8,\n	§9).\n*	VSS and decoupler GND vias pass the islands with anti-pads; 3V3D\n	and 1V2 islands and the 3V3A spine ≥1 mm (est.) back from Edge.Cuts\n	inside GND; islands stay round U1, never toward the array; no\n	per-group cuttable necks.\n*	L3: solid GND, one net, unbroken under the USB pair, Z nets and\n	S-bus; no slots.\n*	L4: all other parts (per-cell RC stacks, 16 muxes under the array,\n	the whole strip, all test pads §10) and the Z nets; no pours inside\n	the array.\n*	Strip (y ≥ +55.25): GND pours on L1 and L4 round the parts,\n	stitched to L3 and to L2 where it is GND (not islands or spine);\n	70–95 % fill; zone clearance ≥0.45 mm to the USB pair, reliefs per\n	§4, §9; out of hole keep-outs; GND via fence along the strip's\n	board edges and round J1 at ≤5 mm pitch.\n*	Side and bottom margins: no pour on L1, L2, L4 and no GND ring\n	trace (L3 covers them).\n*	OPEN: margins: (a) bare (default); (b) GND pours on L1/L4 (and L2\n	clear of every tine end) broken by ≥1 gap so no ring closes round\n	the array.\n*	KiCad L2 (§11): spine, 19 tines and GND strips as tracks; if zones,\n	one per tine, spine and strip, never one 3V3A or GND zone across\n	the array, each piece with a stitching via (e.g. both sides of H9's\n	keep-out).\n*	L2 strip GND zone ends at the spine with clearance; L1 and L4 zones\n	only y ≥ +55.25, never the whole board; L3 one GND zone over the\n	whole outline; island removal \"Always\" on every zone.\n*	Rule area over the array box, copperpour not_allowed only, on F.Cu\n	and B.Cu, plus In1.Cu only if comb and strips are all tracks (leave\n	it out if any is a zone).\n*	After the final fill (§13), inspect over and round the array:\n	In1.Cu shows only tines, spine and GND strips; F.Cu and B.Cu only\n	tracks and pads; no zone fill, unconnected copper or margin pour."
+		(exclude_from_sim no)
+		(at 296 350.014 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "656b4cbb-e0f0-43d7-a6fa-6b257a74538f")
+	)
+	(text "4. Track, gap and via sizes"
+		(exclude_from_sim no)
+		(at 296 548.934 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "b726f359-c782-4737-9652-ee7c4d24d1f9")
+	)
+	(text "*	Create these as KiCad net classes (Board Setup > Net Classes)\n	before routing.\n*	Z (/Multiplexers/Z_*, 16 nets Z_A…Z_P): 0.10 / 0.20; L4 only, no\n	vias anywhere; ≥2 mm from parallel S-bus runs; ≥5 mm from the USB\n	pair and the crystal (Y1, Net-(U1-XTALI), Net-(U1-XTALO),\n	Net-(C24-Pad2)), exception at U1 below; ≤5 fF to any asynchronous\n	signal (L4 rule below).\n*	SBUS (/Multiplexers/S? and /Multiplexers/~{E}, 5 nets S0–S3, ~{E}):\n	0.127 / 0.127; trunk order S0, S1, S3, S2, ~{E}; continuous GND\n	under (L2 strips); ≥2 mm from parallel Z."
+		(exclude_from_sim no)
+		(at 296 552.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "9d22e42a-1408-4315-bd68-95a3ae14df87")
+	)
+	(text "4. Track, gap and via sizes (cont.)"
+		(exclude_from_sim no)
+		(at 384.5 18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "370af6eb-0a2a-4ae6-b5eb-91e27ae1dc0c")
+	)
+	(text "*	SENSOR (Y*, the 247 global OUT nets Y0A…Y15O, Y0P–Y3P, Y5P–Y7P; no\n	Y4P or Y8P–Y15P net): 0.127 / 0.127; inside the cell no branches:\n	SC4702 pin 2 (L1) → via → its 1 kΩ at the cell centre on L4 (≈6–9\n	mm, est.).\n*	SENSOR_RAW (/Multiplexers/Y*_RAW, 251 nets, 1 kΩ / 22 nF node → mux\n	Yn): 0.127 / 0.127; L4, 22 nF → mux input, around the cell-centre\n	parts, no pours; ≈30–36 mm in a 4 × 4 group, up to ≈65–70 mm if the\n	bottom row shares one mux (est.); no length limit, report the\n	longest; U17's cell-less channels Y4P_RAW (R342 / C612), Y12P_RAW\n	(R287 / C331), Y13P_RAW (R273 / C317), Y15P_RAW (R274 / C318): RC\n	beside U17, keep these four short.\n*	ADC_IN (/Processor/ADC*_IN*, 16 nets, R1–R16 pin 2 → C1–C16 → U1\n	PB00–PB15): 0.15 / 0.15; each ≤3 mm and identical on all 16 (§6),\n	DRC rule length max 3 mm; report the 16 lengths with the Z lengths.\n*	USB (/Power and Interface/USB*_D*, 4 nets USBC_D+, USBC_D-, USB_D+,\n	USB_D-; a bare USB_D* matches nothing): 0.15 / 0.15 pair, 89.8 Ω\n	differential on L4 over unbroken L3 (§9); skew, length and ≥0.45 mm\n	spacing as custom DRC rules (below).\n*	POWER_IN (VBUS_IN, Net-(D2-K), 5V, LDOA_IN): ≥0.8 / 0.2 or pour,\n	1.27 A limit. POWER (3V3D, 3V3A spine and trunks, 1V2): ≥0.5 outer,\n	≥1.0 on the 15 µm inner layers, or pour / 0.15; class width 0.5\n	(routing default only); single-part branches and per-sensor/per-mux\n	3V3A stubs (pad → tine via) ≥0.25 as width override. Default (UART,\n	JTAG, BOOT, LEDs, buttons, 1-Wire, TIMING/SYNC, INJ, dividers):\n	edit the existing Default class to 0.15 / 0.15 with 0.45 / 0.20\n	vias.\n*	After Update PCB check each class's net count in Board Setup: Z 16,\n	SBUS 5, SENSOR 247, SENSOR_RAW 251, ADC_IN 16, USB 4, POWER_IN 4,\n	POWER 3; re-check the auto-name Net-(D2-K) after any re-annotation\n	(LDOA_IN, LDOA_EN, ~{FAULT} are labelled). DRC does not check class\n	widths: add track_width min 0.2 on POWER and POWER_IN (necks: 0201\n	≤0.20, WSON 0.375 × 0.4, J1 VBUS 0.6) and check ≥0.25 branches and\n	≥0.5 / ≥0.8 / ≥1.0 trunks by eye.\n*	Z at U1: PB00 (pin 63) is 4.5 mm centre to centre (4.2 mm pad to\n	pad) from USB_D+ (pin 72) and 5.5 mm from XTALI (pin 74), PB01 (pin\n	62) 5.0 mm from pin 72; escape R1/C1 and Z_A toward pin 62 and the\n	USB pair and crystal toward pin 75, opposite ways, the pin 64–71\n	parts (VREFL, VREFH, VANA, USBVBUS, VDD_SOC, VPLL) between; within\n	the ≤3 mm ADC_IN segment the package sets the distance, from R1 on\n	Z_A keeps the full 5 mm (§6).\n*	≤5 fF as geometry: on L4 ≥2 mm gap and ≤20 mm parallel run per Z\n	net, summed over all asynchronous nets (§6); closer only at 90°\n	with no parallel run; the USB pair and crystal keep their ≥5 mm;\n	other layers are shielded by L3, keep L3 unbroken under every Z\n	(§3); 1-Wire stays on L1 inside the array (§5) and where it drops\n	to L4 in the strip follows the L4 rule.\n*	Current capacity (IPC-2221, +10 °C, est.): 0.8 mm on 35 µm outer\n	≈2.0 A, 0.5 mm outer ≈1.45 A, 1.0 mm on 15 µm inner ≈0.65 A; one\n	0.20 via ≈0.5 A (internal) to ≈1 A (external), ≈2.4 mΩ, one 0.3 via\n	≈0.7–1.4 A (JLC plating 18 µm, confirm at order); worst loads 3V3A\n	256 mA, 3V3D 215 mA, 1V2 160 mA, input path ≤0.5 A with 1.27 A\n	limit.\n*	1V2 path U21 pin 1 → MCU-end 4.7 µF and the eight VDD_SOC pins ≤30\n	mΩ including vias (≤5 mV at 160 mA, est., same limit as §8);\n	parallel vias at each layer change (est. 0.5 mm/35 µm ≈1.0 mΩ/mm,\n	1.0 mm/15 µm ≈1.15 mΩ/mm, 0.20 via ≈2.4 mΩ, 0.3 via ≈1.6 mΩ);\n	compute after routing, report with the Z lengths (§13).\n*	Vias 0.20 drill / 0.45 pad, tented, never in pads (regulator and\n	eFuse thermal pads: vias around them, not in them); pad never below\n	0.45, select the matching via option at order; 0.3 / 0.6 optional\n	for power paths outside the array.\n*	VBUS → U18 → 5V → LDO inputs on L4 as pours, no layer change where\n	possible; each POWER_IN layer change ≥3 × 0.20 or ≥2 × 0.3 / 0.6\n	vias; each 3V3D, 3V3A (U22 → star point → L2 spine) and 1V2 trunk\n	layer change ≥2 vias; single-part branches and per-sensor VDD drops\n	to the tines one via.\n*	GND vias: every decoupling and filter cap GND pad its own via ≤0.5\n	mm from the pad by a short trace; ≥2 vias for TVS D1 and D2, eFuse\n	in/out caps, regulator caps and each regulator's and the eFuse's\n	GND return to L3; U19 one via beside each GND pad (3, 8), never in\n	the pad.\n*	Antipads (every via passes L2 and L3): L2/L3 zone clearance 0.2;\n	≥0.2 mm plane copper between neighbouring antipads (centres ≥1.05\n	mm, est.); no via row alongside the USB pair or a Z run; on L2\n	every non-3V3A via in a tine gap (§3), one that must cross a tine\n	keeps ≥0.5 mm tine copper each side of its antipad (≥1.0 mm total,\n	est.).\n*	JLC multilayer 1 oz minimums (re-check at order): track / gap 0.09\n	/ 0.09 built ±20 % (0.10 Z → 0.08–0.12); pad to track 0.1; SMD pad\n	to pad, different nets, 0.15; via 0.15 hole / 0.25 pad, pad ≥0.1\n	larger than hole (0.15 preferred); via hole to hole 0.2, via hole\n	to track 0.2, inner-layer via hole to copper 0.2; PTH hole to track\n	≥0.28 (0.35 recommended), inner-layer PTH hole to copper 0.3, PTH\n	annular ring 0.15 min (0.20 recommended); NPTH ≥0.5; copper ≥0.2\n	from a routed edge; silk line ≥0.15, text ≥1.0 high, pad to silk\n	0.15; mask imaged 1:1 (expansion 0), mask bridge 0.10 (0.13 for\n	black or white mask).\n*	Board Setup before routing: min clearance 0.1; min track and min\n	connection 0.09; min via 0.45, min through-hole 0.20; min annular\n	ring 0.1; min silk clearance 0.15; min text 1.0 / 0.15; mask\n	expansion 0, min mask web 0.10; keep copper-to-edge 0.5, hole\n	clearance 0.25, hole-to-hole 0.25; defaults silk line 0.15, silk\n	text 1.0 / 0.15; predefined vias 0.45 / 0.20 and 0.6 / 0.3; net\n	classes per the table; missing courtyard severity ignore → error.\n*	Custom DRC rules (.kicad_dru, create with the classes). USB: diff\n	pair 0.15 / 0.15, skew ≤0.15, length ≤30, uncoupled ≤≈2 mm (est.),\n	skew and uncoupled as errors; separate rule ≥0.45 mm to all non-USB\n	copper incl. zones (not the class clearance), exempting the pads of\n	J1, U19 and U1 (not FL1) so it applies from the fan-out on.\n*	DRC Z: B.Cu only, no vias, ≥5 mm to the USB class, Y1 pads and the\n	crystal nets Net-(U1-XTALI), Net-(U1-XTALO), Net-(C24-Pad2); Z ≥2\n	mm from the L1 S-bus checked by script or eye; optional L4\n	Z-to-SBUS clearance for the drops to the muxes. ADC_IN: length max\n	3 mm. J1's four SH slots: hole_clearance 0.3 all layers. Via to SMD\n	pad, any net: physical_clearance ≥0.15.\n*	Zones: clearance 0.2 (≥0.45 to USB), solid fill, min width 0.2;\n	reliefs (never solid) on every 0201/0402/0603 pad in a pour (strip\n	only), spoke 0.2, gap 0.2, ≥2 resolved spokes (est.); J1 SH PTH\n	pads reliefs on every layer, 4 spokes ≥0.4 mm.\n*	Exposed pads GND, solid (keep zone_connect 2): WSON-6 pad 7 of U18\n	and U20–U22 bridged straight across the 0.2 mm gap to its GND pin\n	(pin 3 LDOs, pin 5 eFuse), wide and short into the GND pour; eFuse\n	GND pour like the regulators (§8); thermal vias around the package,\n	≥0.15 mm from the pad, within ≈2 mm of the outline (est.), never in\n	the pad; M601Z pad 9 in the array: short track to a via beside it.\n*	0201/0402: both ends same track width and length, never track one\n	end and pour the other; entering track ≤half the pad edge: 0201\n	(0.46 × 0.40 pad) ≤0.20, 0402 (0.56 × 0.62) ≤0.30; POWER branches\n	(≥0.25) neck to 0.20 for the last ≈0.3 mm into 0201 pads (C351, C54\n	on 3V3A, C602 on 3V3D); per-cell 100 nF 3V3A (tine) and GND (L3)\n	vias each by a short necked track (≈0.2–0.3 mm, est.); no teardrops\n	on these pads, or check both ends got the same (td_onsmdpad is on\n	by default)."
+		(exclude_from_sim no)
+		(at 384.5 20.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "4b72181c-8f4d-476f-95fe-382271dfbf25")
+	)
+	(text "5. Sensor array placement"
+		(exclude_from_sim no)
+		(at 384.5 274.535 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "e5d32d6a-fdab-4905-84e2-f27d1f26037c")
+	)
+	(text "*	Order (est.; script where possible, lock each step): (1) outline\n	and holes incl. H9 (§2); (2) 247 Hall sensors on the lattice from\n	sensor_map.csv; (3) nine M601Z and C602–C610 on L1; (4) after Q6,\n	the 16 muxes at their sites, then each mux's 1 µF + 100 nF; (5)\n	U17's special-channel parts; (6) 247 cell stacks by script from\n	connectivity, then by hand H9's cell (§2), the cells round each mux\n	and the nine M601Z cells; (7) 4 mm script (§13) and courtyard DRC;\n	then route, Z corridors first (§6).\n*	Lattice 19 × 13, pitch 8.5 mm: x = −76.5 + 8.5·i (i 0…18), y =\n	−55.25 + 8.5·j (j 0…12), array centre (0, −4.25); each SOT-23-3\n	origin (body centre = Hall element = die) exactly on its point by\n	script.\n*	All 247 on L1 (F.Cu) at one rotation (multiple of 90°), never\n	flipped to B.Cu; choose and record it before placement (suggested\n	180°, pads 1/2 to +x toward the cell centre, est.); check rotation\n	and pin 1 once in JLC's placement preview.\n*	Cell centre (x + 4.25, y − 4.25) belongs to the sensor at (x, y):\n	1.00 kΩ 0201, 22 nF 0402, 100 nF 0201 on L4, one arrangement and\n	rotation (multiples of 90°) in every cell except H9's, the four\n	round each mux and those also holding mux or U17 capacitors.\n*	Capacitors ≥4 mm in-plane from every die: cell centre is 6.01 mm\n	from its four dies, so each capacitor body stays in a keep-in disc\n	r 2.01 mm about it or along the cell axes beyond it; check at\n	maximum body (0402 1.05 × 0.55, 0201 0.70 × 0.40): any orientation\n	0402 centre ≤1.41 mm, 0201 ≤1.60 mm from the cell centre (est.);\n	along a cell axis 0402 radial ≤3.28, tangential ≤2.52, 0201 radial\n	no limit, tangential ≤3.16 (est.); nothing beyond 2.0 mm toward\n	diagonals; no 0402 at an axis midpoint between two dies; resistors\n	exempt; the 4 mm script (§13) uses these maximum bodies.\n*	GND: every GND pad its own through-via at the pad (sensor GND L1 to\n	L3 in the tine gap, never through a tine; 22 nF / 100 nF GND ends\n	on L4; mux pin 12 and its 1 µF + 100 nF GND ends); L3 zone\n	clearance 0.20 (anti-pad Ø0.85), min width 0.20 (est.); beside Z\n	routes non-GND vias ≥1.05 mm apart centre to centre (est.); check\n	the filled L3 for merged anti-pads (§13).\n*	Place from sensor_map.csv (still to generate), never from the\n	schematic drawing; build it from net names (OUT Y<n><mux>, e.g. Y1A\n	U39.2 → R34.2; /Multiplexers/Y<n><mux>_RAW R34.1 → C58 + U2.8), not\n	classes; classes cover only sensor and 100 nF, so class the 1 kΩ\n	and 22 nF first or script-place sensor → OUT → 1 kΩ → _RAW → 22 nF\n	→ cell centre; Y4P_RAW has no sensor; run the 4 mm script (§13)\n	after the RC parts are placed.\n*	Snake: consecutive Gray steps (Y = s XOR (s >> 1)) on neighbouring\n	sensors; twelve 4 × 4 groups Bcr (c 0…3 from left, r 0…2 from\n	bottom) on PB00…PB11, order B00, B01, B02, B10 … B32; bottom row\n	and two right groups on PB12–PB14 (assignment not fixed); PB15\n	takes the seven bottom-right corner sensors.\n*	Halves: s0–s7 → Y0–Y7 (0, 1, 3, 2, 6, 7, 5, 4), pins 9…2; s8–s15 →\n	Y8–Y15 (12, 13, 15, 14, 10, 11, 9, 8), pins 23…16; each group's\n	snake covers one contiguous half per set; turn each mux so its pin\n	2–9 side faces the s0–s7 half (sets the mirror; the pin-1/24 end\n	rule sets the axis).\n*	Muxes U2–U17 (TSSOP-24 4.4 × 7.8, P0.65) on L4 under the array near\n	their group, before the RC stacks, after Nexperia's lead-frame\n	declaration (Q6); pads ±3.60 × ±3.78, courtyard ±3.85 × ±4.03\n	(±2.45 × ±4.15 at notch) (est.); centre each under a die, between\n	four cell centres.\n*	OPEN: mux orientation after the one-cell trial (§14): (a)\n	axis-aligned, courtyard corners ≈0.46 mm from four cell centres,\n	those cells' parts out of the quadrant facing the mux (courtyards\n	clear, JLC 0.4 mm chip-to-SOP), in the other three quadrants and\n	outward axis arms within the limits above; or (b) rotated 45°, cell\n	centres 1.86 mm (long axis) / 2.16 mm (short) beyond the courtyard,\n	parts on the far side, pin 24 ≈3.75 mm from the nearest cell\n	centre.\n*	Mux sites: never under the dies (0, −4.25), (8.5, −4.25), (0,\n	−12.75), (8.5, −12.75) round H9; avoid the dies round an M601Z cell\n	where the group allows; B21 (i 8–11, j 5–8) holds H9 and the (4.25,\n	0) site, B22 the (4.25, +34.0) site; fix sites before\n	sensor_map.csv sets the Gray halves (§14).\n*	Mux decoupling: 1 µF 0402 (C50–C53, C122–C125, C194–C197,\n	C266–C269) and 100 nF 0201 (C54–C57, C126–C129, C198–C201,\n	C270–C273) in the keep-in of the cell centre nearest pin 24, beside\n	its RC stack, ≤4 mm trace from pin 24 (est.); orient the mux so pin\n	24 lands near a cell centre (in (a) pad end ≈0.8 mm from one,\n	est.); ≥4 mm rule outranks at-the-pin; 1 µF never at an axis\n	midpoint.\n*	Mux pins: pin 12 own GND via; pin 24 short trace to a tine via just\n	outside the pin-1/24 end; pin-1/24 end (Z, VCC) toward the Z route,\n	pin-12/13 end (S0–S3, ~{E} on 10/11/13–15) toward the S-bus branch.\n*	Sensor above a mux: VDD and GND vias tented under its body between\n	the pad rows, |x| ≤1.7 mm from the mux centre (est.; pad rows start\n	at |x| 2.125); OUT on L1 to a via outside the footprint at its\n	displaced RC stack; prove the fit on one mux cell in the §14 trial\n	(courtyard vs the four displaced RC stacks, pin-24 decoupling in\n	the keep-in, the overhead sensor's vias) with the 4 mm script;\n	Alloy-42 from Q6 → revisit the under-die position.\n*	U17 (Z_P, PB15) carries the seven corner sensors (Y0–Y3, Y5–Y7)\n	plus cell-less channels with parts at U17: pin 5 (Y4) R342 0 Ω 0402\n	Y4P_RAW → GND via, unfitted C612 22 nF 0402 beside it (keep both\n	footprints); pin 19 (Y12, INJ) R287 1.00 kΩ 0201 + C331 22 nF 0402\n	laid out exactly like a cell RC; pin 18 (Y13, 3V3A/2) R273 + C317\n	from VHALF (R228/R229, 10.0 kΩ 0.1 %, 25 ppm/K); pin 16 (Y15) R274\n	+ C318 from BOARD_ID (R226/R227, 20.0 kΩ 0.1 % / 1.50 kΩ 1 %, no\n	matching rule); pins 17, 20–23 (Y14, Y11–Y8) straight to GND vias.\n*	R228/R229 side by side, same orientation, away from heat; R226–R229\n	near U17 (suggestion, no position set); C317, C318, C331, C612 in\n	cell keep-ins ≥4 mm from every die, ≤1 extra 0402 per keep-in, not\n	in U17's pin-24 decoupling cell (est.); R273, R274, R287, R342 and\n	the dividers exempt; U17 pin 2–9 side toward the corner sensors and\n	R342/C612, pin 16–23 side toward the reference parts and spare GND\n	vias.\n*	INJ (PA21 → R310 1.00 kΩ → INJ → C598 1 µF and R287 → U17 pin 19):\n	R310 and C598 at PA21 in the strip, filtered INJ to R287/C331 at\n	U17 (§6, §7); C598 near U17 only ≥4 mm from every die.\n*	M601Z (test builds): nine on L1 at cell centres x −55.25 / +4.25 /\n	+55.25, y −42.5 / 0 / +34.0 (U270–U278 on 1-WIRE0–8, left to right,\n	bottom row first); a hole on a site moves it one cell along x (H9\n	does not clash); magnet-test a loose part before fitting, report\n	before placement if clearly attracted.\n*	C602–C610 (0201) radial on the cell's ±y axis (mid-gap line between\n	tines), centre ≈2.8–3.99 mm from the cell centre (§15), ≥4 mm from\n	every die, ≥1.0 mm from the M601Z, GND via on the same line; this\n	replaces E Part B F4-04's tangential 1.6–1.8 mm placement: report\n	it so F4-04 is updated.\n*	Under the M601Z: RC-stack vias (22 nF and 100 nF GND vias, and the\n	OUT via if it lands at the 1 kΩ) out of its L1 courtyard (±1.45 ×\n	±1.13, ±1.25 × ±1.25 at ends), centres ≥1.7 mm from the cell centre\n	along the pad axis or ≥1.5 mm across, ≤≈2.8 mm in x, short L4\n	traces; inside the courtyard on L1 only its pads, tracks and the\n	pin-5–pad-9 bridge.\n*	M601Z pads: ALERT 2 and NC 4/6/7/8 open; pad 9 to GND, no via in\n	it; bridge pin 9 to pin 5 (0.25 mm gap) on L1, one GND via beside\n	the package in the tine gap.\n*	U279 (1-WIRE9, PY01) on L4 beside U22, package edges 1.0–1.5 mm\n	apart (≤2 mm from U22's thermal pad); pin 5 and pad 9 on U22's GND\n	pour by short traces and vias beside the pad, not in it; C611 (100\n	nF 0402 X7R) on the far side from U22, ≥1.0 mm from U279, same\n	pour, clear of R298–R300, R308/R309, C343; VDD 3V3D, route 3V3D and\n	1-WIRE9 to it.\n*	3V3D (never 3V3A, never a tine via) for U270–U278, C602–C610 and\n	the 10 kΩ pull-ups: open tree from a strip 3V3D island, one branch\n	per site column (x −55.25 / +4.25 / +55.25) along y on the\n	cell-centre line mid-way between tines (≈90–100 mm each, ≈280–300\n	mm total, est.), on L1 beside the 1-Wire lines, planned with the L1\n	S-bus trunk, no L2 strip; never a loop or joined ends; ≥0.5 mm\n	feeding several sites, ≥0.25 to one; this copper ships on Sale\n	boards too.\n*	3V3D or 1-Wire crossing the L1 S-bus trunk: L4 jump with two tented\n	vias, as short as possible, between Z runs never along, ≥2 mm from\n	parallel Z (est.), clear of RC stacks, no pours; never feed the\n	(4.25, −42.5) site along x across the array."
+		(exclude_from_sim no)
+		(at 384.5 277.821 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "f2ff4732-e752-4c17-a97d-1beaf857be31")
+	)
+	(text "5. Sensor array placement (cont.)"
+		(exclude_from_sim no)
+		(at 473 18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "d37d5b12-e42e-44c5-9e38-fea5f0a71d3c")
+	)
+	(text "*	H9: its keep-out (x 1.75…6.75, y −11.0…−6.0) bars copper on every\n	layer; detour the x = +4.25 branch and 1-WIRE1 on L1 round one\n	side, ≥0.3 mm outside (est.), in the ≈1.37 mm band left by the four\n	neighbouring sensors' pads (x 0 / 8.5, y −12.75 / −4.25, ≈3.87 mm\n	from H9's centre) (0.5 3V3D + 0.15 gap + 0.15 1-Wire, 0.15 to pads,\n	est.); keep those sensors' fan-out vias, incl. the OUT via of (0,\n	−4.25), out of the band.\n*	1-Wire: MCU pin → 100 Ω 0201 at the pin (open-drain, never driven\n	high) → DQ → M601Z pin 3, 10 kΩ to 3V3D on the sensor side (beside\n	the 100 Ω in the strip). Line, pin, 100 Ω / 10 kΩ, sensor: 0 PA18\n	U1.93 R313/R323 U270; 1 PA19 U1.92 R314/R324 U271; 2 PA28 U1.80\n	R315/R340 U272; 3 PA29 U1.79 R316/R335 U273; 4 PA22 U1.89 R317/R327\n	U274; 5 PA23 U1.88 R318/R328 U275; 6 PA24 U1.87 R319/R326 U276; 7\n	PA10 U1.5 R312/R329 U277; 8 PA31 U1.77 R320/R322 U278; 9 PY01 U1.40\n	R321/R325 U279 (bottom, by LDO-A).\n*	Array DQ on L1 beside the 3V3D branches; L4 segments ≥2 mm from\n	parallel Z, crossing at 90° (est.); no length limit (longest ≈150\n	mm, est.); pin swaps never onto PA16/PA17, PA20/PA21, PA25–PA27,\n	and schematic first (§13)."
+		(exclude_from_sim no)
+		(at 473 20.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "b4ef3c55-b41b-4f1d-af36-cec6aa0dcbdc")
+	)
+	(text "6. Z nets and ADC filters"
+		(exclude_from_sim no)
+		(at 473 61.855 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "b6a5e104-ed61-4bf3-af7f-e755aad5fea4")
+	)
+	(text "*	Each Z: Z → R1–R16 100 Ω 0201 → ADC pin, with C1–C16 47 pF C0G 0201\n	from the pin node to GND; both ≤3 mm from the ADC pin, capacitor\n	nearest the pin; each capacitor its own GND via (0.20/0.45 mm) ≤0.5\n	mm from its pad, never shared (est.).\n*	Lay out one channel and copy it to all 16 pins: same parts,\n	orientation relative to the pin, trace lengths and via position; on\n	pins 45–50 the copy is rotated 90°. Z_A → PB00 … Z_P → PB15.\n*	U1 on L4 (flipped footprint, pin numbers clockwise in top view):\n	ADC pins 45–50 (PB15–PB10) on the 26–50 side, 51–54 and 58–63\n	(PB09–PB00) on the 51–75 side; 50/51 corner toward the array and\n	muxes, 75/76 corner (USB 72/73, crystal 74/75) toward the strip and\n	USB-C. PB00 (pad 63) is only 4.5 mm from pad 72 (4.2 mm pad edge to\n	pad edge), 5.0 mm from 73, 5.5 mm from XTALI 74.\n*	Take USB_D± and the crystal nets out of pins 72–75 straight out\n	from the package edge or toward the 75/76 corner, never back along\n	pins 63–71; Y1, C23, C24, R341 beyond the 75/76 corner, ≤5 mm from\n	pins 74/75 (§8).\n*	Offset every filter from its pin toward the next lower-numbered\n	pin, the same on all 16 (R1/C1 from pin 63 toward 62), so R1's Z_A\n	pad and the Z_A track stay ≥5 mm edge to edge from the USB pair and\n	the crystal (≈1 mm offset if the pair runs straight out, est.).\n*	The 16 pin-side nets /Processor/ADC0_IN*, ADC1_IN* (pin, 47 pF, pin\n	end of the 100 Ω; ≤3 mm) are part of the Z node: own class ADC_IN\n	(§4) under the Z coupling rules; measure the ≥5 mm USB/crystal rule\n	from R1–R16 outward.\n*	Supply pins in the ADC run: VIO_ADC 42/55 (C20/C22 100 nF, via R17\n	from 3V3A), VSS 43/56, VDD_SOC 44/57 (1V2, 100 nF each). Place\n	these four 100 nF first, each at its pin with its own GND via\n	beside pad 43 or 56, then fit the 16 filters within 3 mm.\n*	1V2 to pins 44/57 by via from its L2 island; VIO_ADC from R17 to\n	pins 42 and 55 under the package body inside the pad ring, not\n	through the filter fan-out (est.); a 1V2 or VIO_ADC trace crosses\n	ADC_IN or Z only at 90°, never parallel.\n*	One GND net (§3) but one ADC ground point at VREFL (pin 64) and VSS\n	(pin 66): return the VANA (C31 4.7 µF, C34 100 nF) and VREFH (C40\n	10 µF, C43 100 nF) decouplers through their own GND vias beside it.\n*	Keep HF digital returns out of the ADC corner (pins 42–67, the 16\n	filters, the Z entry): route USB, crystal, JTAG, UART, LED tracks\n	and the 3V3D (≤215 mA) and 1V2 (≤160 mA) loops so their L3 returns\n	never pass through the corner or between the ADC ground point and\n	the array GND entry; same for the array → LDO-A return. MCU pins\n	beside the ADC pins carry only static or scan-synchronous signals;\n	route pin 40 (PY01, 1-WIRE9 via R321) away from pin 45.\n*	≤5 fF to any asynchronous net (§4; est. geometry, Z and ADC_IN on\n	L4 0.10 mm over L3): an asynchronous L4 trace may run parallel to a\n	Z or ADC_IN net only at ≥2 mm edge to edge and ≤20 mm per Z net\n	summed over all asynchronous nets; otherwise cross at 90° on\n	another layer with L3 between; L1/L2 traces are shielded by\n	unbroken L3.\n*	Asynchronous nets: TIMING, SYNC, SOLVER_BUSY (PA16/PA17/PA30);\n	/Processor/1-WIRE0–9 and their MCU stubs; UART0 (PA00/PA01), JTAG\n	(PA04–PA08), spare PA09; LEDs (PA25/PA27, Net-(D5-A)/Net-(D6-A));\n	/Processor/BUTTON, BOOT0, BOOT1; FAULT (~{FAULT}); USBVBUS; INJ PWM\n	Net-(U1-PA21); USBC_D±, USB_D±; Net-(U1-XTALI), Net-(U1-XTALO),\n	Net-(C24-Pad2).\n*	Static or scan-synchronous, class rules only: 3V3A_EN, the VHALF\n	and BOARD_ID dividers, filtered /Multiplexers/INJ (DC); S0–S3 and\n	~{E} with Net-(U1-PA11…PA15) (≥2 mm from parallel Z, §4); the other\n	Z nets.\n*	INJ: PA21 (U1 pin 90) 0/3.3 V 200 kHz PWM → R310 1.00 kΩ 0201 →\n	C598 1 µF X5R 0402 (≈4.5 mV p-p ripple, est.). R310 at pin 90 so\n	Net-(U1-PA21) ≤3 mm (est.); C598 at R310's INJ pad with its own GND\n	via; both in the strip on L4, ≥5 mm from Z nets, ADC filters and\n	crystal, off the regulator pours.\n*	Only filtered /Multiplexers/INJ leaves the strip: Default class, on\n	L1 across the Z fan-in into the array (§7), ≥2 mm from parallel Z\n	wherever on L4 (est.); ends at R287 (1.00 kΩ) + C331 (22 nF) beside\n	U17 pin 19 (§5); C331 ≥4 mm from every die.\n*	Z has priority on L4 in the array (no vias, §4): plan Z corridors\n	before any Y*_RAW, along block boundaries where possible so they\n	pass beside, not through, the Y*_RAW runs; other L4 nets give way\n	(sensor OUT on L1 to a via beside its 1.00 kΩ; a Y*_RAW run\n	crossing a Z hops to L1 with two vias); the Z never moves; settle\n	corridors on the §14 trial route (bottom row, right-hand groups,\n	sixteenth Z).\n*	Z length: no hard limit, no length matching; route each Z as short\n	as its path allows, never meander. Node C ≈50 pF + 0.098 pF/mm of\n	Z, plus the 47 pF and ≈4 pF sample capacitor (est.). After routing\n	extract and report every Z length and every ADC_IN length (16\n	filters identical, ≤0.3 pF at ≤3 mm, est.)."
+		(exclude_from_sim no)
+		(at 473 65.141 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "3d9cf11f-1490-4815-9fa8-cc704a18cb91")
+	)
+	(text "7. S-bus"
+		(exclude_from_sim no)
+		(at 473 231.341 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "e208f1f1-f9d2-48f1-8f04-27bcf1022458")
+	)
+	(text "*	PA12–PA15 = S0–S3 (U1 pins 11–14), PA11 = ~{E} (pin 6); each\n	through its own 100 Ω 0201 on L4 (R24–R27 S0–S3, R28 ~{E}) ≤5 mm\n	from its MCU pin, so Net-(U1-PA11…PA15) stay ≤5 mm. 10 kΩ ~{E}\n	pull-up R30 to 3V3A on the mux side of R28 (net ~{E}), near the\n	MCU.\n*	EMC margin assumes both the 100 Ω and slow pads on PA11–PA15: pads\n	reset fast (PAD_CTL 0x01010056), firmware sets SR 0, SPD 00 and\n	moderate drive, e.g. DS 010 = 78 Ω; edge τ ≈16–24 ns (est.) into\n	≈90–135 pF per line.\n*	One S-bus tree on L1: trunk in the strip plus branches, no loops;\n	order S0, S1, S3, S2, ~{E} everywhere (mux pins 10, 11, 13, 14,\n	15).\n*	x-direction trunk in the strip, on the far side of the 3V3A spine\n	from the array, over L2 GND, off the 3V3D and 1V2 islands and their\n	edges. Each branch crosses the spine once at 90°, then runs along y\n	on a cell-centre line (x + 4.25, middle of a GND strip) to its\n	muxes, jogging round the cell-centre vias.\n*	One branch per block column shared by its three stacked muxes, plus\n	branches for the PB12–PB15 muxes (bottom row, right-hand groups,\n	sixteenth mux); never a separate branch per mux from the strip.\n*	Branches stay off the temperature-sensor lines x = −55.25 / +4.25 /\n	+55.25: B2x (i 8–11) branch at x = −4.25 or +12.75 (+4.25 carries\n	H9's Ø5 keep-out at (4.25, −8.5) and the M601Z at (4.25, −42.5 / 0\n	/ +34.0)).\n*	In the array no two L1 nets cross, each cell-centre line carries\n	one net group; no x-direction S-bus run in the array (if\n	unavoidable, cross each tine at 90° on L1 beside a sensor's 100 nF\n	via); never run an S line along a tine.\n*	Drop to L4 at each mux with one via per line. GND via (L2 GND ↔ L3)\n	≤1 mm (est.) from every S-bus layer-change via: at R24–R28, each\n	mux drop, any strip jumper.\n*	Strip crossings: plan L1 nets (S-bus trunk, 1-Wire fan-out, INJ) so\n	they do not cross; where two must, one takes a short L4 jumper\n	outside the Z fan-in, ≥2 mm from every Z net; never an L4 jumper\n	inside the array. Scan signals ≥2 mm from parallel Z where both are\n	on L4 (mux drops, jumpers).\n*	Z fan-in: the 16 Z run on L4 from the array top edge to U1 pins\n	45–54 and 58–63 and never change layer; any net from U1 toward the\n	array that crosses it changes to L1 on the MCU side and crosses at\n	≈90° (est.). Never add a Z via, in strip or array, to make room;\n	move the crossing net to L1.\n*	S-bus: one via per net at R24–R28's far pad (after R30 on ~{E}) up\n	to the L1 trunk. 1-WIRE0–8 and the U270–U278 3V3D feed: via to L1\n	just past the 100 Ω / 10 kΩ junction near U1, never on L4 across\n	the fan-in. INJ: via to L1 from C598, into the array like an S-bus\n	branch (may share the PB15 branch line), via down to L4 at\n	R287/U17.\n*	1-WIRE9 (pin 40 → R321 → U279 beside LDO-A) stays on L4 if U279 is\n	on pin 40's side of the fan-in, leaving pin 40 away from Z_K…Z_P at\n	pins 45–50; otherwise it crosses on L1.\n*	Load budget (soft, est.): ≈90–135 pF per line (16 × 3.5 pF + ≈10 pF\n	pin, R24–R28 and ≈17 vias + ≈0.11 pF/mm copper) leaves ≈600–650 mm\n	of copper per line (trunk + branches + drops); a shared-branch tree\n	is ≈600–750 mm (est.), so keep trunk and branches direct; after\n	routing extract length and capacitance of S0–S3 and ~{E}, report\n	with the Z lengths (§13); above ≈650 mm re-check τ and m32 (not a\n	hard stop)."
+		(exclude_from_sim no)
+		(at 473 234.627 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "db831cd8-2083-4741-84b9-4a658f132a4b")
+	)
+	(text "8. Electronics strip"
+		(exclude_from_sim no)
+		(at 473 353.792 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "fa415d8b-e36a-46b1-8ab2-8cb4ac645b70")
+	)
+	(text "*	Die distances (nearest die to nearest point of body or metal, never\n	centre or pads): regulators, crystal, eFuse ≥15 mm; LDO-A ≥30 mm;\n	whole J1 (shell, contacts, steel mid plate) ≥25 mm; no steel,\n	magnets or aluminium plate within 25 mm, incl. the pogo probe block\n	(§10) and SW1/SW2 (both preferably ≥30 mm; check a probe and a\n	switch with a magnet); 10 µF 0805 (C26, C27, C40, C48, C347, C349,\n	C350) ≥12 mm (est.); 4.7 µF 1206 C31, C333 ≥16 mm (est.); FB1, FB2,\n	FL1 in the strip ≥15 mm (est.): FB1 on the strip side of C31 (≥16\n	mm), FB2 at J1 (≥25 mm), FL1 in the USB chain.\n*	In y (top die row +46.75, top edge +86.75), any x: 12 mm → y ≥\n	+58.75; 15 → +61.75; 16 → +62.75; 25 → +71.75; 30 → +76.75; for |x|\n	> 76.5, y ≥ 46.75 + √(D² − dx²), dx = |x| − 76.5 (LDO-A ≈+73.5 at x\n	−90, ≈+71 at x +94). LDO-A band only ≈10 mm deep, cut by the M3\n	keep-outs at y +81.75 (Ø7, down to y +78.25) near H3/H4/H6; only\n	LDO-A's body must meet 30 mm, its pour may reach lower.\n*	Strip order (check every distance with the §13 script before\n	routing): (1) J1 (y ≥ +71.75, x with the enclosure), then H6 and\n	partner hole ≤≈15 mm each side, H4 fixed; (2) LDO-A (U22) with its\n	≥10 × 10 mm pour, U279 (≤2 mm from its pad, §5) and R298–R300 in\n	the y ≥ +76.75 band, apart from J1 in x, together with the probe\n	block (§10); SW1/SW2 (≥25 mm) in the same top band; then U19 ≤5 mm\n	from J1 and FL1 (§9); (3) U1 within the ≤30 mm USB pair length of\n	J1, U21 beside it; then U20, U18 and Y1 at y ≥ +61.75.\n*	Regulators U20/U21/U22 (TLV75901 WSON-6): ≥8 mm apart, each on its\n	own ≥10 × 10 mm L4 GND pour joined to pad 7 and pin 3, ≈6 L3 vias\n	around the pad, never under it (est.). Caps at their own pins,\n	smallest nearest, GND straight to pin 3 / pad: 22 nF / 100 nF\n	1.0–1.5 mm, 4.7 µF / 10 µF ≤3 mm, pad edge to pad edge (est.);\n	output capacitance ≥0.47 µF after derating.\n*	At IN pin 6 / OUT pin 1: U20 C338 22 nF + C335 4.7 µF / C344 100 nF\n	+ C347 10 µF; U21 C339 22 nF + C336 4.7 µF / C345 100 nF + C348 4.7\n	µF; U22 C340 22 nF + C337 4.7 µF (after R298–R300) / C346 100 nF +\n	C349 10 µF; C350 at the star point, not here.\n*	Feedback: R_top and 22 nF C_FF side by side from OUT at the\n	output-cap pad to FB pin 2, R_bottom to pin-3 GND (U20 R304 100k /\n	R305 20k / C341; U21 R306 12.0k / R307 10.0k / C342; U22 R308 100k\n	/ R309 20k / C343); all ≤≈3 mm from pin 2, FB ≤3 mm on the\n	regulator's layer, no via (est.), away from 5V, VBUS_IN, eFuse,\n	1-Wire, S-bus; each resistor pair side by side off hot copper. Pin\n	5 (DNC): pad open, no track, via or pour, never reassign its net to\n	GND.\n*	Enables: U20/U21 EN (pin 4) tied to own IN (pin 6) at the package.\n	U22: R303 10 kΩ EN to GND at the pin; R302 1 kΩ in series from\n	3V3A_EN (PA20, U1 pin 91) at the U22 end; room beside EN for DNP\n	R301 (1 kΩ 0402, 3V3D → EN) with a short 3V3D spur; TP18 on the EN\n	side of R302, short trace.\n*	LDO-A shunt R298–R300 (3 × 1 Ω 1 % 0603 parallel = 0.333 Ω, from\n	5V): side by side, symmetric between two short bars, compact, ≤5 mm\n	between taps (est.), off LDO-A's hottest copper (≤≈100 °C). Kelvin\n	taps TP17 (5V) and TP19 (LDOA_IN) each on its own trace from its\n	side's pads, no load current (incl. U20's 5V share) in them;\n	default width OK, pads anywhere in the §10 probe block.\n*	D3 (B5819W SOD-123, K on 3V3D, A on 3V3A): never on or beside\n	LDO-A's pour; preferably off all regulator pours (e.g. near the\n	MCU, ≤≈60 °C), beside LDO-D acceptable; 3V3D/3V3A links short,\n	≥0.25 mm.\n*	3V3A star point C350 (10 µF 0805) near the MCU (C349 + C346 stay at\n	U22 OUT); one trunk U22 → C350 pad; each load leaves that pad on\n	its own trace, never chained: the L2 spine; R20 → FB1 (VANA); R22\n	(VREFH); R17 (VIO_ADC); R30, R226, R228. No sensor/mux current in\n	copper feeding R20/R22/R17; never take VANA, VREFH, VIO_B01 or\n	VHALF from the spine.\n*	1V2: C348 4.7 µF + C345 100 nF at U21 OUT, C47 4.7 µF where 1V2\n	reaches the MCU, one 100 nF per VDD_SOC pin 7, 17, 20, 44, 57, 69,\n	83, 94 (C32, C35, C36, C37, C39, C41, C45, C46); never lump the two\n	4.7 µF at the LDO. U21 pin 1 → farthest VDD_SOC ≤30 mΩ (≤5 mV at\n	160 mA, est.): U21 near U1, short wide trunk into a 1V2 ring or L2\n	island under U1 (e.g. ≤30 mm of ≥1.0 mm on L1/L4 ≈15 mΩ), ≥2 vias\n	per layer change (est.); no bead, 0 Ω, neck or series test pad;\n	TP21 on a short spur.\n*	U1 orientation (est.): 26–50 side toward the array (−y), pin 51 at\n	−y; in board coordinates the ADC corner is U1's −x/−y, USB/crystal\n	−x/+y (J1 above U1, to −x), S-bus (pins 6, 11–14) leaves +x. Name\n	directions by pin number, not footprint ±x/±y.\n*	Analog area (pins 42–67, filters, C20/C22, C31/C34/C40/C43, FB1,\n	R17/R20/R22 and twins, Z entry, 3V3A feed) vs digital (USB 72/73,\n	FL1, U19, J1, crystal 74/75, JTAG 1–3/99/100, UART 24/25, BOOT\n	18/19, 1-Wire, LEDs, TIMING/SYNC 97/98, test pads), on one GND net\n	and unbroken L3: no digital track through the analog area, between\n	filters and array or along VANA/VREFH feeds; only static or\n	scan-synchronous lines (S-bus) cross it.\n*	Order round U1 (L4, est.): (1) Y1, C23/C24, R341 ≤5 mm from pins\n	74/75, past the pin-75 corner; (2) C34 (VANA 67), C43 (VREFH 65),\n	C49 (VPLL 71), 100 nF 0402, ≤1 mm, C43/C34 taking the pin side at\n	63–67; (3) the 16 filters (§6) on pins 45–63; (4) the other 100 nF,\n	one per pin; (5) bulk caps C26, C27, C29, C31, C33, C40, C47, C48,\n	FB1, R17/R20/R22/R33 and DNP R18/R21/R23, bulk on the strip side of\n	its pin, never toward the array; (6) strap, button, RESETN, WAKEUP,\n	DC-DC parts.\n*	Pin decoupling: 100 nF C17, C18, C19, C21, C25 at VPMC 31 and\n	VIO_B00 9/15/85/96; C26 10 µF at 31; C27 10 µF for the whole\n	VIO_B00 bank at 85 (pin-85 100 nF as tight as C49, est.); VIO_ADC\n	42/55: C20 at 42, C22 at 55, 100 nF, no bulk, fed by R17 0 Ω 0603\n	(DNP R18 beside); PMCCAP 33: C33 4.7 µF 0603 + C30 100 nF; OTPCAP\n	23: C29 4.7 µF 0603 + C28 100 nF, nothing else on either; VPLL 71:\n	3V3D → R33 0 Ω 0603 → C48 10 µF → C49 100 nF at the pin.\n*	Each 100 nF on L4 beside its pin (C34/C43/C49 ≤1 mm, others ≤2 mm,\n	est.); pin → cap pad → supply via, never pin → via → cap; own GND\n	via per cap, never shared between pins; bulk outboard of the 100\n	nF; 1V2/3V3D from the L2 islands into the cap, not the pin; VPLL,\n	VANA, VREFH, VIO_ADC enter via their 0 Ω, bead or resistor at the\n	cap end. ≤N mm from a pin (here, §6, §13) = routed same-layer\n	length from the U1 pad toe to the part's nearest pad (Y1: 74 →\n	Y1.1; 75 → R341 → Y1.3), GND via excluded.\n*	U1 grounds (no exposed pad) VSS 8, 10, 16, 22, 32, 43, 56, 66, 70,\n	76, 84, 95, DCDC_GND 28 and VREFL 64: each a ≤1 mm trace (est.) to\n	its own L3 via, never shared."
+		(exclude_from_sim no)
+		(at 473 357.078 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "476bbfdf-ff01-495d-870e-7d3cc481e358")
+	)
+	(text "8. Electronics strip (cont.)"
+		(exclude_from_sim no)
+		(at 561.5 18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "6621399a-7f5e-463f-83fa-da0bb127d496")
+	)
+	(text "*	Pins 63–71: nothing passes between C43/C34/C49; VREFL 64, VSS 66,\n	VSS 70 via at the pad toe before the cap row; USBVBUS 68 and\n	VDD_SOC 69 escape between C34 and C49, C38 and the pin-69 100 nF in\n	a second row ≤3 mm (est.). Pins 21–33: OTPCAP 23, VPMC 31, PMCCAP\n	33 caps and C600 on the pin side; R332–R334 and R311/C599 one row\n	behind, ≤3 mm (est.).\n*	VANA 67: star → R20 1 Ω → FB1 → C31 4.7 µF 1206 → C34 100 nF 0402\n	nearest the pin, GND via next to VSS 66; bead never between C34/C31\n	and the pin. VREFH 65: star → R22 3.3 Ω → C40 10 µF 0805 → C43 100\n	nF 0402 nearest the pin, GND via next to VREFL 64. VREFL 64 to GND\n	by its own via. R20 and R22 from the same star point (VREFH never\n	above VANA).\n*	Selector pairs R17/R18 (VIO_ADC), R20/R21 (VANA, FB1 pad-1 node),\n	R22/R23 (VREFH): twin beside partner, MCU-side pad on the same\n	node, no stub; route both fully (3V3A from star to the fitted part,\n	short 3V3D spur to the DNP pad); never fit both; VANA and VREFH\n	move together, VIO_B01 may move alone.\n*	DC-DC unused: no inductor/capacitor footprints on DCDC_LP or\n	DCDC_IN, no copper DCDC_SNS to 1V2/VDD_SOC; DCDC_SNS 21, DCDC_LP\n	29, DCDC_IN 30 each to GND by own 10 kΩ 0201 (R332, R333, R334) ≤3\n	mm (est.), GND via at the resistor. PY07…PY02 (34–39) and PY00\n	(41): no track, via or pour. RESETN 26 tied straight to 3V3D (no\n	supervisor, RC, button or pad), C600 100 nF ≤2 mm (est.) on its own\n	GND via. WAKEUP 27: R311 10 kΩ to GND + C599 100 nF at the pin.\n*	Straps at the MCU pins: BOOT1 PA03 (18) R29 10 kΩ + C42 22 nF, R32\n	1 kΩ at the pin end, SW1/TP9 run after R32; BOOT0 PA02 (19) R31 10\n	kΩ + C44 22 nF, TP8 trace from behind them; BUTTON PA26 (82) R337\n	10 kΩ (from 3V3D) + C601 22 nF, R338 1 kΩ at the pin end, SW2 run\n	after R338 (R32/R338 position conflicts with §2, see §14).\n*	Crystal Y1 (24 MHz, 2016, CL 8 pF) ≤5 mm from pins 74/75 toward the\n	75/76 corner, Z ≥5 mm away: C23 10 pF C0G on XTALI (74/Y1.1); R341\n	0 Ω 0402 in series at XTALO (75) before the Y1.3/C24 node, inside\n	the 5 mm zone; C24 10 pF at Y1.3; C23/C24 stay 0402 for load\n	retuning by rework after the bring-up frequency measurement; stock\n	Crystal_SMD_2016-4Pin (rotate or flip OK, never a mirrored land\n	pattern). Each path ≤5 mm, similar length, L4 only, no vias, over\n	unbroken L3.\n*	Crystal grounding and keep-out: Y1 pads 2/4 and C23/C24 GND each\n	own L3 via beside (not in) the pad; L4 GND guard round Y1, C23,\n	C24, R341, stitched to L3, open only for XTALI/XTALO;\n	XTALI–C23–GND–C24–Y1.3 loop as small as possible, closed through\n	VSS 76. No other net on L1/L4 under or between them and pins 74/75\n	or inside the guard; L2 there plain GND, no island; no L3 cut-out.\n	Pins 77–81 fan out away from Y1, never between Y1 and 74/75 or\n	under Y1/C23/C24, ≥1 mm (est.) from XTALI/XTALO past the pads.\n*	USB vs crystal: pair leaves 72/73 straight out toward J1 on the\n	side away from 74/75, guard between the pair and XTALI; past the\n	fan-out ≥2 mm (est.) crystal to USB copper, ≥0.45 mm pair to guard\n	(§9); C49, C48, R33 tight on the pin-70 side. Within ≈1 mm of the\n	0.5 mm-pitch pad ends (U1 71–74, U19 pads 2/3, J1 B7/B6 vs A5/A8)\n	the 0.45 mm is waived, but no other net runs parallel to the pair\n	(est.).\n*	Emissions: Y1 ≥10 mm (est.) from J1 and the board edge (y ≈\n	+61.75…+76.75); JTAG TCK, TIMING (PA16), SOLVER_BUSY (PA30), INJ\n	PWM (PA21) and LED drive (R336/D5, R339/D6) short, on L4 over\n	unbroken L3, never along the board edge or past J1; S-bus (L4 only\n	U1 to R24–R28 ≤5 mm, then L1, §7) also off the edge and away from\n	J1.\n*	eFuse U18 (TPS2553): C332 100 nF right beside pins 6 (IN) and 5\n	(GND), short wide traces, GND straight to pin 5 / pad, not a\n	distant via; 1 µF at OUT; damper R288 1 Ω 1206 + C333 4.7 µF 1206\n	in series on VBUS_IN close to IN; FAULT to TP11 only. TVS D1 ≤3 mm\n	from IN, in line on the FB2 → pin 6 feed passing over its cathode\n	pad 1, no stub; anode pad 2 by ≥2 L3 vias at the pad (est.).\n*	ILIM R293 (22.0 kΩ 1 % 0402) right beside pin 2, same layer, ≤2 mm\n	(est.), no via; its GND end Kelvin to pin 5 / pad on its own trace,\n	never a shared via; no test pad on ILIM. Pad 7 bridged to pin 5 on\n	L4, to L3 by short wide copper and ≈4 vias around (not in) it\n	(est.), separate from the ILIM return.\n*	1206 parts C333, C31, R288: centre ≥5 mm from J1, every board edge,\n	the mounting holes and bosses; long axis parallel to the nearest\n	edge; not between pogo block and clamp boss (§10) or across a\n	likely bend line; L4 only.\n*	Input: connector → TVS D2 → FB2 120 Ω → VBUS_IN, no capacitor\n	before FB2. Join J1 VBUS sites (A4/B9 x −2.4, A9/B4 x +2.4, y\n	−3.67) on L1 in POWER_IN copper (§9), never across the pair or CC\n	on L4. D2 cathode ≤3 mm (est.) from that join, anode ≥2 L3 vias at\n	the pad beside J1 GND/shell; FB2 right after D2, Net-(D2-K) ≤≈6 mm\n	(est.), never beside VBUS_IN, 5V, the pair or CC; then VBUS_IN\n	(POWER_IN) from FB2 pin 2 through D1 to U18.\n*	USBVBUS divider R294 2.2 kΩ (from 5V) and R297 22 kΩ beside C38 100\n	nF, ≤3 mm from pin 68 (est.); 5V to R294 from outside the analog\n	corner, never across the USB pair, crystal guard or VANA/VREFH\n	feeds.\n*	SW1 (BOOT1), SW2 (BUTTON), D5 white (PA27), D6 red (PA25) on L4 in\n	the strip (TS-1088 2.0 mm tall, L1 ≤1.0 mm), each directly over its\n	actuator or light pipe (downward, through the bottom shell or led\n	to the side), positions agreed with the enclosure first; SW1\n	operable with the case closed while the plug goes in, via a plastic\n	plunger with ≥0.3 mm travel (est.), no dome preload; no bare metal\n	path from outside to either switch (a touchable metal button needs\n	an ESD diode). D5/D6: KiCad pad 1 = cathode (GND), K silk mark at\n	pad 1, check in JLC preview; no VOC-emitting adhesive near the\n	LEDs, incl. glued light pipes or windows."
+		(exclude_from_sim no)
+		(at 561.5 20.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "6e1d8182-f630-4ddd-ad24-3bb57cdb2325")
+	)
+	(text "9. USB"
+		(exclude_from_sim no)
+		(at 561.5 215.23 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "3f4d5762-4126-4091-a833-1a728ca93ec3")
+	)
+	(text "*	Chain J1 → ESD array U19 (≤5 mm) → choke FL1 → U1 pins 72/73; all\n	four on L4 with the strip (§3), flip J1 to B.Cu too; nets USBC_D±\n	connector → choke, USB_D± choke → MCU.\n*	Placement order, then route: (1) J1, y fixed by the edge line (§2),\n	choose x, then H6 on one side and the partner hole on the other\n	(§2, §14), H4 does not move; (2) U19 ≤5 mm behind J1, pads 1–5\n	toward J1 and 6–10 toward FL1, the pair crossing its 1.0 mm width\n	(pad 2 → 9, 1 → 10, 0.835 mm), not its 2.5 mm length; (3) FL1 after\n	U19, with room for the D± swap via pair if it goes there, pair\n	straight through (pads 1/4 → 2/3, ≈1.9 mm), R295/R296 tight beside\n	it; (4) U1 with its 51–75 side along y and pin 75 toward J1 (+y),\n	so 72/73 and 74/75 face J1, the 26–50 side faces the array and the\n	Z nets arrive at the pin-50/51 corner (ADC pins 45–63).\n*	Budget ≈17 mm (est.) for FL1 → U1 within the 30 mm, after ≤5 mm J1\n	→ U19, ≈1 mm across U19, ≈2 mm U19 → FL1, ≈2 mm across FL1 and ≈3.2\n	mm per line of swap-via barrels.\n*	Check the Z rule (≥5 mm from the pair and the crystal, §4) when\n	placing U1: pin 63 (PB00, Z_A via R1) is 4.5 mm from pin 72 on the\n	same side; bring Z_A…Z_D in from −y and take the pair and crystal\n	out toward +y; never orient U1 so the pair passes the ADC pins or\n	the Z nets pass the J1 side.\n*	Pair: 0.15 / 0.15 mm on L4 over unbroken L3 = 89.8 Ω; length ≤30 mm\n	per line, J1 pad to U1 pad (USBC_D± + USB_D± added, U19 and\n	R295/R296 pads on the line, not branches; each via barrel ≈1.6 mm\n	est.); skew ≤0.15 mm on each KiCad pair (USBC_D±, USB_D±) and in\n	total J1 to U1, corrected next to where it arises (pad fans, bends,\n	the J1 joins), not at the far end; ≥0.45 mm to other copper; no\n	series resistors, test pads, stubs or vias except the two J1 joins,\n	the R295/R296 bypass pads and the one D± swap via pair.\n*	The 0.45 mm applies outside the 0.5 mm-pitch pad fields of J1, U19\n	and U1 (0.2 mm gaps: J1 B7–A5 CC1, B6–A8 SBU1; U19 pads 2/9 to GND\n	3/8; U1 72–71 VPLL, 73–74 XTALI); FL1 meets it (partner pad 0.45\n	mm); leave each field within ≈1 mm with ≤1 mm uncoupled length per\n	line (est.); write the KiCad clearance rule for tracks only, so it\n	exempts these pads.\n*	Keep each pair track ≥1 mm (est.) from any edge of the L3 plane\n	under it, chiefly the Ø7 keep-outs of the holes beside J1 (they\n	void L3; DRC does not check the rim); the board edge is no concern\n	(D± pads ≈6.9 mm inside).\n*	J1 joins on L4, no vias: D+ = A6/B6, D− = A7/B7; pad x at footprint\n	y −3.67 (pads 1.14 mm long): B7 D− −0.75, A6 D+ −0.25, A7 D− +0.25,\n	B6 D+ +0.75; join D+ A6–B6 behind the row (footprint −y); join D−\n	B7–A7 directly in front of the pad tips (y −3.10), inside the\n	connector body (F.Fab y −3.65…+3.65), with a tented 0.15 mm track,\n	mask intact, no via or exposed copper there; pair leaves side by\n	side, D− from B7, D+ from the A6–B6 join; each join 1.0 mm, stubs\n	≤1.5 mm (est.) beyond the junction and equal; fallback only if the\n	front join cannot be made: one via pair on D− (stub ≤1 mm, est.),\n	recorded.\n*	U19 (DQA0010A project land pattern, flow-through): D+ 2/9, D− 1/10,\n	CC1 4/7, CC2 5/6, GND 3/8; join GND 3 and 8 through the package\n	centre and run the strip out at both ends between the D+ and CC1\n	lanes, short and wide; one GND via to L3 at each end, beside the\n	pad, never in it, ≤≈1 mm from the pad end (est.); spread the lanes\n	so the via keeps ≥0.45 mm from the pair (≈0.2 mm only where that\n	does not fit within ≈1 mm, the one accepted exception).\n*	Protected segment J1 → U19 (USBC_D±, CC1, CC2): as short and\n	straight as possible, arcs with the largest radius that fits, no\n	90° corners; branch only beyond U19 (R289/TP15 off pad 7, R290/TP16\n	off pad 6, FL1 and R295/R296 off pads 9/10), never between J1 and\n	U19; unprotected traces on L1 and L4 ≥0.45 mm, ≥1 mm where possible\n	(est.), never parallel (GND, shell and Net-(D2-K) exempt).\n*	CC1 crossing: at J1 CC1 (A5, footprint x −1.25) is on the D− side\n	and CC2 (B5, +1.75) on the D+ side, while U19's lanes run D−\n	(1/10), D+ (2/9), GND (3/8), CC1 (4/7), CC2 (5/6); turn U19's CC\n	lanes toward CC2 and cross CC1 over the pair on L1 with two vias,\n	at 90°, vias ≥0.45 mm from the pair (no return via needed; add one\n	only where it fits ≥0.45 mm from the pair); never swap the pair\n	between J1 and U19.\n*	OPEN: D± swap position, decide before routing (one swap through a\n	via pair is unavoidable; with the present FL1 pinning it falls\n	between U19 and FL1): (a) keep the schematic, swap between U19 and\n	FL1 on USBC_D±; or (b) swap FL1's windings on the schematic\n	(USBC_D+ pad 1 → USB_D+ 2, USBC_D− 4 → USB_D− 3, R295/R296 follow\n	their windings) and swap between FL1 and U1 on USB_D±.\n*	Layer changes (D± swap and CC1 crossing): L2 under every L1 USB or\n	CC segment and ≥1 mm (est.) either side solid GND, no 3V3D/1V2\n	island or island edge; D+ and D− through identical via pairs (L4 →\n	L1 → L4); each signal via with its own GND stitching via (joining\n	L2 and L3 GND), centre ≤1 mm (est.), placed alike on both lines,\n	≥0.45 mm edge to edge from the pair's tracks and vias; spread at\n	each via pair short and identical; count the barrels in the length\n	(two per line, ≈3.2 mm, est.); 0.15 / 0.15 on L1 over L2 is the\n	same ≈89.8 Ω.\n*	Choke bypasses: unfitted (DNP) 0 Ω 0402 R295 (FL1.1–2, D−) and R296\n	(FL1.4–3, D+) right beside FL1 as mirror images; each line runs\n	through its bypass pad into the choke pad, no branch stub;\n	identical D+ and D− detours so the skew stays ≤0.15 mm.\n*	At U1 (LQFP-100, 0.5 mm pitch): 71 VPLL (R33, C48, C49), 72 D+, 73\n	D−, 74 XTALI (Y1.1, C23), 75 XTALO (R341 → Y1.3/C24, corner pin);\n	pair straight out from 72/73 at right angles to the package edge;\n	Y1, C23, C24, R341 on the pin-75 corner side, VPLL parts on the\n	pin-70 side (§8); past the pads pair ≥2 mm (est.; 2.54 mm where\n	room, never <1.27 mm) from Y1, C23, C24, R341 and the XTALI/XTALO\n	traces, never between or under the crystal or VPLL parts.\n*	PB00–PB02 (pins 63/62/61) are 4.5–5.5 mm from pin 72: fan\n	R1–R3/C1–C3 away from the pair toward pin 60 so Z_A–Z_C keep ≥5 mm\n	(§4).\n*	One 5.1 kΩ per CC pin, never shared; SBU open; shell to GND.\n*	J1 VBUS sites A4/B9 and A9/B4 (footprint x ±2.40): ≥2 vias 0.3/0.6\n	mm each just behind the pad, never in it, the two sites joined on\n	L1 (POWER_IN, ≥0.8 mm, for the 1.27 A limit, est.), never behind\n	the pad row on L4, across the signal fan-out or on L3; GND sites\n	A1/B12 and A12/B1 (x ±3.20): ≥2 GND vias to L3 each, ≤≈1 mm from\n	the pad (est.).\n*	Lead every J1 pad out to the rear (footprint −y); on L4 under J1's\n	body no vias, no exposed copper and no non-GND copper except the\n	tented D− join.\n*	J1 shell slots (SH, GND): 4-spoke thermal reliefs (spokes ≥0.4 mm)\n	to GND on every layer, not solid, one GND via beside each slot; the\n	legs (1.01 mm, stop inside the 1.6 mm board, no wave or selective\n	solder) must be soldered; footprint attr smd, no paste on the\n	slots; reflow limit 260 °C peak ≤10 s; slots meet JLC plated-slot\n	limits (≥0.5 mm wide, length ≥2 × width).\n*	OPEN: SH annular ring 0.15 mm (pads 0.9 × 2.0 / 0.9 × 1.7 mm over\n	0.6 × 1.7 / 0.6 × 1.4 mm slots; JLC minimum, 0.20 mm recommended,\n	DFM will flag, §13): accept, or widen the four SH pads in the\n	project footprint to 1.0 mm (1.0 × 2.1 and 1.0 × 1.8 mm, ring 0.20)\n	keeping HRO's slot sizes and positions.\n*	OPEN: how the shell legs get solder (§13 Order settings): paste on\n	the four SH pads in the project footprint (F.Paste becoming B.Paste\n	once flipped, pin-in-paste) or a PCBA remark.\n*	Return cluster at J1: J1 GND and shell vias, D2 anode via (§8) and\n	U19 GND vias together; L2 under J1, D2, U19 and FL1 solid GND, no\n	3V3D/1V2 island."
+		(exclude_from_sim no)
+		(at 561.5 218.516 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "6ecdb09f-55ca-4c1d-a01b-fbd98c9626b4")
+	)
+	(text "10. Test pads and the pogo fixture"
+		(exclude_from_sim no)
+		(at 561.5 476.741 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "0d898e61-5518-4ffd-9b6d-239527b829b5")
+	)
+	(text "*	Probes P100-E2 (reseller data, unverified): head Ø1.5 mm, 90° cone;\n	length 33.3 mm, stroke 6.5 mm, 3 A; receptacle / mounting hole Ø1.7\n	mm; minimum pitch 2.54 mm; spring force ≈1–2 N (est.), measure one.\n*	Footprint tiramisu-footprints:TestPoint_Pad_D2.5mm_Pogo_P100 on\n	TP1–TP26: Ø2.5 mm pad, copper and mask only, no paste; Ø4.0 mm\n	courtyard (probes ≥4.0 mm apart, other parts ≥0.75 mm from the\n	pad); silk ring Ø3.2 mm, fab layer marks the Ø1.5 mm head; excluded\n	from BOM and placement file.\n*	Silk: flipped to B.Cu, the Reference (1 mm text, 0.15 mm stroke, y\n	−2.6) goes to B.SilkS mirrored; keep it at the default position and\n	place every pad in the same orientation (at 5.08 mm pitch it clears\n	the neighbour's ring by ≈0.25 mm, est.); run the DRC silk-overlap\n	check and check the bottom silk in JLC's Gerber viewer; the signal\n	name (Value) stays visible on B.Fab at y +2.6, copied to B.SilkS\n	only where it fits (SOLVER_BUSY does not at 5.08 mm).\n*	All probed pads on the bottom (B.Cu), in the strip; no via in a pad\n	(short trace); no part inside a courtyard.\n*	Grid: centres on a 2.54 mm grid with origin at H1's centre, axes\n	parallel to the board edges; H4 only checks rotation (H1→H4 179.0 ×\n	148.0 mm, not a multiple of 2.54 mm; H4 goes onto the grid only if\n	the final outline moves it, §2).\n*	Spacing ≥4.0 mm (courtyard), ≥5.08 mm for a hand-drilled block: on\n	the grid ≥5.08 mm orthogonal (5.68 mm at a 5.08/2.54 offset), never\n	the 2.54/2.54 diagonal (3.59 mm); ≥4.0 mm only for an off-grid pad.\n*	Band (recheck when strip, outline and top holes are final): over\n	the array (|x| ≤ 76.5) probe centres at y ≥ +71.75 (25 mm),\n	preferably ≥ +76.75 (30 mm); grid y = −66.25 + 2.54·n, 5.08 mm rows\n	+73.45, +78.53, +83.61 (at +83.61 the pad edge is 1.9 mm inside the\n	+86.75 edge).\n*	Block (est., provisional): 3 rows × 9 at +73.45 / +78.53 / +83.61\n	(≈40.6 × 10.2 mm between centres, ≈44.6 × 14.2 mm courtyard; +73.45\n	row 26.7 mm from the dies, under the preferred 30 mm) or 2 rows ×\n	13 at +78.53 / +83.61 (every pad ≥30 mm; ≈61.0 × 5.1 mm between\n	centres, ≈65.0 × 9.1 mm courtyard); may split into its three\n	groups, each in the band; rig cluster at the end nearest a top-edge\n	hole.\n*	No other B.Cu part inside the block area; keep tall B-side parts\n	(J1, SW1) outside it; every pad centre ≥5.75 mm from each M3 hole\n	centre (copper keep-out r 3.5; ≥6.0 mm with an Ø8 washer keep-out).\n*	Reserve the top ≈15 mm (y +71.75…+86.75) for J1, the top-edge\n	holes, LDO-A (y ≥ +76.75 over the array) and the block before the\n	rest of the strip: first J1, then its flanking holes, then LDO-A\n	and the block.\n*	Neighbour = centre <7.5 mm (est.), diagonals included (on the grid\n	the 5.08, 5.68 and 7.18 mm positions); a pair that must not be\n	neighbours is ≥7.62 mm apart."
+		(exclude_from_sim no)
+		(at 561.5 480.027 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "a6538c1a-6db3-4154-a3b4-5b5ea7c71145")
+	)
+	(text "10. Test pads and the pogo fixture (cont.)"
+		(exclude_from_sim no)
+		(at 650 18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "4e8321e7-1a28-4d72-9dc5-73d99b036a7d")
+	)
+	(text "*	TP10 (VBUS_IN), TP17 (5V), TP19 (LDO-A input) never neighbours of\n	TP20 (3V3D), TP21 (1V2), TP22 (3V3A) or any MCU-pin pad (TP1–TP8,\n	TP23–TP26), preferably not of TP9 or TP18; TP20 and TP22 never\n	neighbours of TP21.\n*	GND pads TP12–TP14 never neighbours of TP10, TP17, TP19, TP20 or\n	TP21, except TP14 beside TP10 (probe-and-ground pair), and then\n	TP14 never beside TP17, TP19 or TP20 (TP21 per 1V2 scope access);\n	TP11 (FAULT) and TP15/TP16 (CC1/CC2) may buffer the 5 V pads; TP18\n	(LDO-A EN) may be beside TP20, bridging them on the bench only.\n*	OPEN: 1V2 scope access: (A) TP10 – TP14 – TP21 in line on 5.08 mm\n	steps (TP21 10.16 mm from TP10), TP21 ≥7.5 mm from TP10, TP17,\n	TP19, TP20 and TP22; or (B) no GND beside TP21, captures at C47\n	(not C348) pad 1 with a ≈5 mm ground spring on pad 2 on L4, both\n	pads reachable from the bottom, no part within ≈2 mm on the probe\n	side; either way 20 MHz bandwidth limit and the ground spring,\n	never the long ground lead.\n*	Magnetic: magnet-check a P100 spring; probe block in the strip ≥25\n	mm from the nearest die, preferably ≥30 mm; during gantry runs no\n	steel within 500 mm below the dies and only brass, nylon, titanium\n	or aluminium within 100 mm of the magnet path (every pad is within\n	≈55 mm, est., of the pen area), so steel P100s never touch the rig\n	cluster during a run.\n*	OPEN: rig-cluster contact during gantry runs: non-magnetic spring\n	contacts (BeCu, magnet-checked) or soldered fine wires.\n*	Force ≈26–50 N (est.): clamp the board on its bosses; during gantry\n	calibration contact only the rig cluster; rig-cluster pad centres\n	5.75–10 mm from the centre of a top-edge hole (H3, H4, H6 or the\n	moved top holes; clears the Ø6 case boss on B.Fab); not H5/H7\n	(≈11.8 mm from the dies), H1/H8 (≈15.6 mm) or H2 (≈18.6 mm).\n*	Full-block fixture: back the board from the top over the strip\n	(flat plate, hold-down fingers ≤≈10 mm from the block, or on the\n	H3/H4/H6 keep-outs), never on the array; relieve the plate at J1's\n	four L1 shell-slot pads; backing within 25 mm of the dies nylon or\n	brass.\n*	Probe plate (stroke 6.5 mm, working ≈4.3 mm, est.) clears the\n	tallest B-side part under it by ≥1 mm or is pocketed (J1 3.26 mm,\n	SW1 2.0 mm, U1 ≈1.6 mm est.); a gantry-run plate also clears the\n	USB-C plug overmould.\n*	Fixture drilling: TP1–TP26 centres (not in the CPL) from the\n	IPC-D-356 export or a pcbnew script, relative to H1 with the axis\n	set by H4; check against a 1:1 print of B.Cu (mirrored in x) before\n	drilling.\n*	Groups: rig cluster TP24 TIMING (PA16), TP25 SYNC (PA17), TP26\n	SOLVER_BUSY (PA30), TP9 BOOT1, TP12 GND (no 3V3D pad);\n	programming/debug TP1 UART0_TX, TP2 UART0_RX, TP3–TP7 JTAG\n	TDO/TDI/TCK/TMS/TRST, TP8 BOOT0 (never driven high, unconnected in\n	the fixture), TP23 PA09 (spare), TP13 GND; power/bring-up TP10\n	VBUS_IN + TP14 GND, TP11 FAULT, TP15/TP16 CC1/CC2, TP17 5V, TP19\n	LDO-A input, TP18 LDO-A EN, TP20 3V3D, TP21 1V2, TP22 3V3A.\n*	No pads on D+/D−, regulator FB nodes, the current-limit pin, the\n	crystal nets (XTALI U1.74/Y1.1/C23.2, the Y1.3/C24.2/R341 node,\n	XTALO R341 to U1.75), RESETN (U1.26) or WAKEUP (U1.27); keep C23\n	pad 2 clear of neighbouring parts and reachable by a probe tip on\n	L4.\n*	Pad traces: signal pads (TP1–TP9, TP11, TP15/TP16, TP18, TP23–TP26)\n	Default 0.15 / 0.15; TP10, TP17, TP19 POWER_IN (≥0.8 mm); TP20–TP22\n	POWER; never narrow a power-pad tap to 0.15 mm.\n*	U1 test-pad pins: 1–4 TDI, TDO, TRST, PA09; 18 BOOT1 (R32 → TP9);\n	19 BOOT0 (TP8); 24/25 UART RX/TX; 78 SOLVER_BUSY; 97–100 SYNC,\n	TIMING, TMS, TCK; ADC pins 45–54 and 58–63; place U1 with the\n	76–100 side toward the top edge and the 26–50 side toward the\n	array, test-pad lines leaving the 76–100 and 1–25 sides (name sides\n	by pin number, never left / top).\n*	All U1 test-pad lines are asynchronous for the Z ≤5 fF rule: out of\n	the 100 Ω / 47 pF filter area, ≥2 mm from every Z net, never\n	parallel; cross a Z at 90° on L1 with L2/L3 GND between; no length\n	limit, keep direct.\n*	TP26 (pin 78) away from Y1, C23/C24 and R341, never between the\n	crystal and pins 74/75, ≥0.45 mm from the USB pair (§9).\n*	Rig drive: the rig drives TP25 and TP9 only while VBUS is on,\n	releases both before removing VBUS, with series resistance in its\n	cable; TP25 straight to U1 pin 97 (PA17), no on-board resistor; TP9\n	→ R32 1 kΩ → PA03 (pin 18), R29 10 kΩ to GND; TP9 driven at 3.3 V\n	high or released only, never low or 5 V; BOOT1 must read ≥2.31 V,\n	so R32 + cable ≤4.29 kΩ: ≤2.2 kΩ in the cable (2.50 V at the pin).\n*	Bring-up: TP20 is only the debug probe's voltage reference, never\n	connect a probe or adapter VCC output to it; TP2 and TP4–TP7 have\n	no series resistor: plug USB in before connecting or powering the\n	adapter, disconnect or power down the adapter before unplugging\n	USB; JTAG TCK ≤25 MHz, start at ≤5 MHz (est.) through pogo probes\n	or flying leads."
+		(exclude_from_sim no)
+		(at 650 20.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "2d6308ea-118e-4679-abed-4c4a51d95129")
+	)
+	(text "11. Magnetic rules (all together)"
+		(exclude_from_sim no)
+		(at 650 188.645 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "0e532b8e-f01a-4c9a-ac3c-8bb2b40ba5f9")
+	)
+	(text "*	Capacitors ≥4 mm in-plane from every die; 4.7 µF 1206 (C29823) C31\n	(VANA, at U1 pin 67, so it also limits the ADC corner) and C333 ≥16\n	mm; 10 µF 0805 (C380347) C350 (3V3A star point), C26, C27, C40,\n	C48, C347, C349 ≥12 mm.\n*	Regulators, crystal and eFuse ≥15 mm; LDO-A ≥30 mm; whole J1 (shell\n	and mid plate) ≥25 mm; measure nearest die to nearest point of body\n	or metal, never centre or pads.\n*	For |x| ≤ 76.5 (top row y +46.75): y ≥ +58.75 (12 mm), +61.75 (15\n	mm), +62.75 (16 mm), +71.75 (25 mm), +76.75 (30 mm); beyond |x| =\n	76.5 measure the radius to the corner die.\n*	No steel, magnets or aluminium plate within 25 mm of the dies (pogo\n	springs §10, shield cans, standoffs); SW1/SW2 (TS-1088-AR02016,\n	C720477, stainless cover and domes) bodies ≥25 mm (y ≥ +71.75 for\n	|x| ≤ 76.5), preferably ≥30 mm (y ≥ +76.75), i.e. the top 15 mm of\n	the strip, e.g. beside J1 (§8); magnet-check a loose switch.\n*	Case hardware nylon or bare (unplated) brass only.\n*	No closed copper loops under the array: comb tines never joined, no\n	pours in the array on L1/L4.\n*	Within 4 mm of a die only component pads exposed: no fiducials,\n	copper logos, text or other mask openings; vias tented (§4);\n	fiducials in the strip, the board margin or JLC's rails."
+		(exclude_from_sim no)
+		(at 650 191.931 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "15698d1e-d673-4a19-9bae-4d589460fc9e")
+	)
+	(text "12. Thermal"
+		(exclude_from_sim no)
+		(at 650 237.476 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "c0cd0061-f59e-4ae1-9f55-6521da631a06")
+	)
+	(text "*	U20/U21/U22 (TLV75901 WSON-6, L4) ≥8 mm apart body to body; LDO-A\n	≥30 mm from the dies (§8).\n*	OPEN: regulator spacing reference: body to body (≥8 mm) or centre\n	to centre (≥10 mm).\n*	Each regulator on its own ≥10 × 10 mm L4 GND pour joined solidly to\n	the thermal pad (pad 7) and pin 3; vias around (not in) the pad to\n	L3 GND; GND stitching vias at ≈5 mm centres round each pour (est.);\n	worst junction (≈137 K/W, 40 °C case, 5.5 V) LDO-A ≤112 °C, LDO-D\n	≈103 °C, core LDO ≈85 °C (limit 125 °C), assuming the strip fill.\n*	No other heat source on a regulator pour (no other LDO, U18 or U1);\n	LDO-A's pour holds only its own input/output capacitors and U279\n	(≤2 mm from its pad, §5); R298–R300 at the pour's edge, not its\n	centre.\n*	Strip copper fill 70–95 % on every layer outside the array: pour\n	all four layers per §3 (L1/L4 GND, L2 GND with the 3V3D/1V2 islands\n	and the 3V3A spine, L3 solid GND), keeping the USB pair's ≥0.45 mm\n	(§9).\n*	U18 (TPS2553): own GND copper, PowerPAD to L3 GND by short, wide\n	copper, vias around (not in) the pad; off the regulator pours.\n*	U1: each of its 14 GND pins (VSS, DCDC_GND pin 28, VREFL pin 64)\n	its own via to L3 (est.); off the regulator pours.\n*	Spread the heat sources along x, never stacked (LDO-A 0.28, LDO-D\n	0.24, core LDO 0.24, MCU 0.24 W).\n*	Board at the regulator pins up to ≈89 °C (LDO-A), ≈82 °C (LDO-D),\n	≈70 °C (core LDO) (est.); capacitors on or beside a regulator pour\n	≥X6S, X7R on LDO-A's pour; X5R (−55…+85 °C) C334 (5V, eFuse OUT)\n	and C598 (INJ: at the R310 / strip end, or ≥4 mm from any die if\n	near U17) off every regulator pour; if C334 must sit on a pour,\n	first change it in the schematic to 0603 X7R C29936\n	(CL10B105KA8NNNC).\n*	D3 never on LDO-A's pour (beside LDO-D is acceptable); J1 (−30…+80\n	°C), D5/D6 (−40…+85 °C) and FB2 (assumed ≤55 °C) off the regulator\n	pours and away from LDO-A and LDO-D.\n*	Do not crowd the regulators against the array edge (top row ≈11 °C,\n	bottom row ≈3.6 °C above ambient, est.); after the trial route\n	(§14) re-run thermal-2026-11-14/ with the real L1–L4 fill and\n	re-check this margin, the E§10.H bias figures and the nine E§11\n	heat-map sites."
+		(exclude_from_sim no)
+		(at 650 240.762 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "38454bb3-4b8a-4760-9225-52c5648a3ccd")
+	)
+	(text "13. Checks during and after layout"
+		(exclude_from_sim no)
+		(at 650 321.072 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "110541b4-ecb5-4e1a-aa3c-53a18f34418b")
+	)
+	(text "*	Place and route every unfitted or option part like a fitted one,\n	never delete one to free space: R18/R21/R23 beside the fitted\n	R17/R20/R22, each pair on one node (VIO_ADC, FB1 input, VREFH),\n	never both fitted; R301 (1 kΩ, 3V3D to LDO-A EN, bring-up option)\n	at U22 pin 4; R295/R296 across FL1 (§9); C612 (22 nF) beside the\n	fitted 0 Ω R342 at U17 pin 5 (Y4P_RAW), ≥4 mm from every die (§5);\n	fitted 0 Ω R341 in the XTALO path (§8), replaceable by a series\n	resistor\n*	After Update PCB: 1,277 footprints = 1,235 fitted + 7 DNP (R18,\n	R21, R23, R295, R296, R301, C612) + 26 test pads + 9 holes; DRC\n	with schematic parity on: 0 parity errors, 0 unconnected items;\n	KiCad net classes per §4 before routing; DRC clean incl. hole\n	keep-outs and courtyards\n*	Before routing, in tiramisu-prod-pcb.kicad_dru: Z ↔ USB ≥5 mm; Z ↔\n	Y1, C23, C24, R341 and XTAL nets ≥5 mm; Z ↔ SBUS ≥2 mm; USB ↔ all\n	other copper ≥0.45 mm; no Z vias anywhere (custom rule, whole\n	board); USB_D± and USBC_D± routed with the pair router, skew\n	checked with the length tuner\n*	By eye: Z (L4) ≥2 mm from parallel S-bus runs on L1; Z class starts\n	at R1–R16, check the ADC_IN fan-out at U1 (pins 72 USB_D+ and 74\n	XTALI are 4.5/5.5 mm from pin 63 PB00, same side); every\n	asynchronous-to-Z parallel run ≤5 fF (§4)\n*	Distance script after placement and after any move, part body to\n	nearest die: every capacitor footprint, fitted or not, ≥4.0 mm\n	(incl. C612, the 32 mux caps C50–C57, C122–C129, C194–C201,\n	C266–C273, and C598 if near U17); regulators, crystal, eFuse ≥15\n	mm; LDO-A ≥30 mm; USB-C shell ≥25 mm beyond the last sensor row;\n	pogo block ≥25 mm, preferably ≥30; every 10 µF 0805 (C26, C27, C40,\n	C48, C347, C349, C350) ≥12 mm; 4.7 µF 1206 C31, C333 ≥16 mm; FB1,\n	FB2, FL1 ≥15 mm (est.)\n*	Measure and record: U19 ≤5 mm from J1; D1 ≤3 mm from U18 pin 6\n	(IN); D2 at J1 VBUS pins A4/A9/B4/B9, as close as placement allows;\n	R293 (ILIM) Kelvin to U18 pin 5 (GND); no capacitor on Net-(D2-K);\n	R1–R16 (100 Ω) and C1–C16 (47 pF) ≤3 mm from U1 pins 45–54, 58–63,\n	each 47 pF on its own GND via, identical on all 16; R24–R28 ≤5 mm\n	from U1 pins 11–14, 6; C34/C43/C49 (100 nF) ≤1 mm from pins\n	67/65/71; Y1, C23/C24, R341 ≤5 mm from pins 74/75; every other §8\n	decoupler at its pin\n*	Record: three TLV75901 ≥8 mm apart, each on its own ≥10 × 10 mm\n	pour, vias around (not in) the pad, input and output caps at the\n	pins; D3 (B5819W) not on LDO-A's pour; no X5R part (C334, C598) on\n	a regulator pour; cell-centre stacks (§5) and H9 radial parts (§2);\n	placed sensors, mux groups and Y assignments match sensor_map.csv\n*	Visual: no comb tine end joined; L3 unbroken under the USB pair, Z\n	nets and S-bus; L2 GND strip under every L1 S-bus run (overlay L1\n	on L2); Edge.Cuts at the USB-C line; Z lengths extracted (§6); USB\n	length ≤30 mm, skew ≤0.15 mm (§9); 3D view: L1 parts ≤1.0 mm,\n	SOT-23 sensors ≤1.25 mm (needs custom ≤1.25 mm SOT23-3L model)\n*	Silk: no reference designators inside the array on either side\n	(keep on F.Fab/B.Fab, show in strip where they fit); text ≥1.0 mm\n	high, line ≥0.15 mm, ≥0.15 mm from pads; pin-1 marks on U1, U2–U17,\n	U18–U22, FL1, dot at pin 1 of each M601Z (U270–U279), none on Hall\n	sensors; D5/D6 K mark at KiCad pad 1 (GND side); TPn label beside\n	each pogo pad on B.SilkS outside the Ø3.2 mm ring; datum marks at\n	H1, H4; strip B.Silkscreen: name, Rev (matches schematic title\n	blocks), date (§15), Test/Sale check box, serial write-in field\n*	Before ordering: overlay J1 footprint (…_HRO2020) on HRO's\n	2020-12-08 drawing (±0.05 mm); ohmmeter a loose WCM2012F2SF,\n	ideally before routing USB: 1–2 and 4–3 ≈0.3 Ω, 1–4 open, else fix\n	footprint numbering and route; JLC impedance calculator\n	(JLC04161H-3313, 1.6 mm, edge-coupled coated microstrip on L4\n	referenced to L3, 0.15/0.15 mm), record next to the 89.8 Ω in §4/§9\n	(≈87.5 Ω est.); if outside 85–94 Ω change the USB class (§4) and §9\n	before routing\n*	Order files: Fabrication Toolkit 5.3.1 (not 5.2.0), Exclude DNP\n	components from BOM ticked; base build CPL 1,235 rows, BOM 42 lines\n	/ 1,235 parts (R17, R20, R22, R33, R298–R300 present; R18, R21,\n	R23, R295, R296, R301, C612 absent); test pads and holes excluded\n	from BOM and position files by footprint attributes\n*	Sale build (FT ignores KiCad 10 variants): delete the 40 test-only\n	parts (U270–U279, R312–R329, R335, R340, C602–C611) from FT bom.csv\n	(fix quantities) and positions.csv, or use BOM preset JLC, variant\n	Sale, CSV plus kicad-cli pcb export pos --variant Sale\n	--exclude-dnp --format csv --units mm, columns renamed Designator /\n	Mid X / Mid Y / Rotation / Layer; expect CPL 1,195 rows, BOM 41\n	lines / 1,195 parts, C18164586 263, C1525 27, C270366 22, C473048\n	9, no M601Z\n*	Every kicad-cli CPL with --exclude-dnp; KiCad BOM header must read\n	Designator (relabel Reference in the JLC preset); never upload a\n	kicad-cli BOM made without --format-preset CSV; four lines exceed\n	200 designators (22 nF C1532 259, 100 nF 0201 C18164586 272 / Sale\n	263, 1.00 kΩ C270365 255, SC4702 C52993621 247): FT splits at 200,\n	split a KiCad CSV by hand; on JLC matching page re-tick both rows\n	of all four and check totals\n*	JLC placement preview, both sides, before confirming: pin 1 or\n	polarity of U1, U2–U17, U18–U22, U270–U279, Y1, FL1, J1, and SC4702\n	pin 1 on a sample of U23–U269 in every row, all one rotation (tape\n	Q3); D5/D6 cathode mark on KiCad pad 1 (GND side); diode bands on\n	pad 1 (K) of D1, D2 (SMF6.0A), D3 (B5819W); L4 parts mirrored, not\n	only rotated; R17, R20, R22, R33, R298–R300 placed, 7 DNP not\n*	FT rotation: with Apply automatic translations ticked FT adds +270°\n	to names starting LQFP-, TSSOP-, DFN-, USON-10 (incl. project DFN-8\n	M601Z and USON-10 U19) and +180° to SOT-23; WSON-6, crystal, USB-C,\n	choke, SMF/SOD-123, LEDs, TS-1088 go out at KiCad rotation; fix a\n	wrong part with an FT Rotation Offset field on its footprint, never\n	by rotating it on the board; kicad-cli CPL carries no offsets,\n	check every part type\n*	Order settings: JLC04161H-3313 selected explicitly, impedance\n	control on, ENIG, tented vias; single board, no panel; 5 mm rails\n	on ±x edges only (J1 overhangs +y by ≈0.46 mm, courtyard ≈0.96 mm);\n	Standard PCBA both sides; remark Please use a 0.10 mm stencil\n	(confirm JLC accepts); order number at specify a location,\n	JLCJLCJLCJLC in L4 strip silk, clear of pads and test-pad\n	courtyards, never inside the array; any mask colour (finest pad\n	gaps ≈0.2 mm (est.) clear 0.10 mm green, 0.13 mm black/white); JLC\n	DFM: resolve or accept every mask-bridge, annular-ring and silk\n	warning"
+		(exclude_from_sim no)
+		(at 650 324.358 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "69dbc523-b82b-4feb-8a32-79f4620f2bea")
+	)
+	(text "13. Checks during and after layout (cont.)"
+		(exclude_from_sim no)
+		(at 738.5 18 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 1.6 1.6)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "b6bbadb8-029b-4d6c-a391-a8cbe24b7d60")
+	)
+	(text "*	OPEN: J1's four shell tabs are plated slots (0.6 × 1.7 mm rear, 0.6\n	× 1.4 mm front; pads 0.9 × 2.0 / 0.9 × 1.7 mm) with no paste (attr\n	smd): order remark J1 TYPE-C-31-M-12: solder the 4 through-hole\n	shell tabs (confirm JLC accepts) or F.Paste on the four SH pads\n	(pin-in-paste) in the project footprint; check all four fillets on\n	arrival\n*	Update the schematic first, then Update PCB; new or edited\n	footprints (incl. sensor footprint with the custom SOT23-3L model)\n	in libraries/footprints/tiramisu-footprints.pretty, assigned in the\n	schematic first; new 3D models in a project folder (e.g.\n	libraries/3dmodels/) as KIPRJMOD/..., never absolute paths or\n	per-user variables; stock KICAD10_3DMODEL_DIR models are fine\n*	First boards: run E§13's whole list and plan probe access for it:\n	3V3D current at 48 MHz, 3V3A off, with and without R18; 50\n	hot-plugs with 0.3 m and 2 m cables from a stiff 5.25 V source,\n	VBUS_IN ≤6.5 V; output short 1.08–1.27 A, FAULT low within 3–11 ms;\n	1V2 present before reset release, ≥1.150 V while streaming and\n	through clock steps, power-up peak ≤1.280 V (§10, 1V2 scope\n	access); current at 8 kHz ≤460 mA; 60 min closed-case soak at 40 °C\n	and 5.5 V, every regulator case ≤100 °C, LDO-A capacitor\n	temperature measured; conducted-emissions pre-scan ≥6 dB margin;\n	ESD gun"
+		(exclude_from_sim no)
+		(at 738.5 20.4 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "badba202-4d91-41d4-a80e-8cecda28f7e6")
+	)
+	(text "14. Open before placement"
+		(exclude_from_sim no)
+		(at 738.5 67.99 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "8218f24a-b1f0-4ffa-a59f-e67bd8cb2b75")
+	)
+	(text "*	Generate sensor_map.csv incl. the PB12–PB14 group assignment\n*	Final outline, strip and hole positions: H6 on one side of J1 and a\n	partner hole on the other, both ≤15 mm from J1 (est.); H4 does not\n	move; glass outline fixed with the board outline, clear of the M3\n	pan heads (§2)\n*	OPEN: partner hole = the nearer corner hole or a tenth M3 hole H10\n	(§2)\n*	Placement order: first outline and H1 (origin of the 2.54 mm pad\n	grid) with H4 as rotation datum (moving H1 moves every pad off\n	grid; smallest outline moves it 6.0 mm, x −87.5 → −81.5, not a\n	multiple of 2.54 mm); then J1; then the top-edge holes flanking it;\n	then LDO-A and the probe-block area together (3 × 9 or 2 × 13 pads\n	at 5.08 mm, y ≥ +73.45, rig cluster nearest a top-edge hole, §10);\n	then the rest of the strip, TP17/TP19 with the three 1 Ω LDO-A\n	input resistors (§8), snapped to grid once H1 is fixed\n*	Case openings for SW1/SW2 and D5/D6 windows or light pipes (bottom\n	shell or side), set with strip placement (§8); Nexperia mux\n	lead-frame declaration (Q6); magnet test a loose M601Z before\n	placing U270–U278 (test builds), report before placement if clearly\n	attracted (weak cling may be only Ni plating)\n*	Trial route of bottom sensor row, right-hand groups and sixteenth Z\n	to settle 4 vs 6 layers; trial placement of one mux cell (§5):\n	courtyard vs four displaced RC stacks, pin-24 decoupling in the\n	cell-centre keep-in, vias of the sensor above, run the 4 mm script\n	(§13); after the trial route re-run thermal model G with the comb's\n	real L2 fill before relying on the ≈11 °C top-row figure or the\n	do-not-crowd margin (§12)\n*	OPEN: H9's cell RC parts (§2) incl. the choice for its 22 nF, which\n	has no legal position at maximum body size\n*	OPEN (each before the step it gates): mux orientation (a) or (b)\n	after the one-cell trial (§5); margin pours (a) or (b) (§3); glass\n	reach past M3 heads, if needed (§2); D± swap position (§9); J1\n	shell-tab soldering and SH pad width (§9, §13); 1V2 scope access\n	option A or B (§10); rig-cluster contacts for gantry runs (§10);\n	regulator spacing reference (§12); single- vs double-sided assembly\n	(§15)\n*	OPEN (sections disagree, one answer each): R32/R338 (1 kΩ) at the\n	MCU-pin end (§8) or at the switch (§2); ≈6–9 mm sensor OUT run on\n	L1 to a via beside the 1.00 kΩ (§6) or via at the sensor then L4\n	(§3, §4); Z (L4) to S-bus (L1) ≥2 mm in plan view across layers\n	(§4, §13) or same layer only (§7); USB uncoupled length ≤≈2 mm\n	total (§4 custom rule) or ≤1 mm per line at each pad field\n	J1/U19/U1 (§9); 100 nF from 3V3A spine to GND at each L1 S-bus\n	crossing (§3, adds ≈7–8 capacitors)"
+		(exclude_from_sim no)
+		(at 738.5 71.276 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "5b81e049-6539-4d01-b171-9a2fca801713")
+	)
+	(text "15. Assembly, silkscreen and rework"
+		(exclude_from_sim no)
+		(at 738.5 163.856 0)
+		(effects
+			(font
+				(face "Arial")
+				(size 2.286 2.286)
+				(bold yes)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "8c195468-1810-495a-822a-02c58cf4dcce")
+	)
+	(text "*	Order: JLC Standard PCBA both sides (§3); L1 = 247 Hall sensors,\n	nine array M601Z and their 100 nF; L4 = everything else incl. tenth\n	M601Z and every cell RC stack; reflow peak 240 ± 5 °C (TI parts\n	rated 260 °C); JLC X-rays WSON/USON/DFN automatically (adds to\n	quote); reflow L1 first, L4 (LQFP-100, USB-C, choke) last (est.,\n	ask JLC)\n*	OPEN: single- vs double-sided assembly (E§15); this section follows\n	§3 until decided\n*	CPL both sides with Layer column: Designator / Mid X / Mid Y /\n	Rotation / Layer; leave out TP1–TP26 (§10) and fiducials; Sale\n	boards without the 40 test-only parts\n*	Stencil 0.10 mm both sides (order remark; check what JLC offers):\n	U19 0.565 × 0.2 mm apertures area ratio ≈0.74 at 0.10 mm, ≈0.62 at\n	0.12 mm (IPC-7525 0.66); keep split EP paste windows, never one\n	full-pad aperture: WSON-6 (U18, U20–U22) 2 × 0.81 × 0.64 mm; M601\n	DFN-8 2 × 0.9 × 0.7 mm; U19 GND pads 3/8 0.565 × 0.36 mm\n*	Fiducials: JLC adds 5 mm rails on a single-board order with 1 mm\n	fiducials 3.85 mm from the rail edge, board fiducials optional but\n	add them: three per populated side (F.Cu, B.Cu), asymmetric L near\n	three corners, spread wide; outside the array and H1–H4 Ø7 mm\n	keep-outs, ≥3 mm from edge (est.), ≥1 mm from other copper, ≥4 mm\n	in-plane from every die; Fiducial:Fiducial_1mm_Mask2mm (or\n	_Mask3mm), Ø1.0 mm copper in Ø2.0–3.0 mm mask opening, no paste,\n	bottom set flipped to B.Cu; schematic symbols Mechanical:Fiducial\n	FID1–FID6, in_bom no; tick Exclude from position files; local pair\n	diagonally across U1 only if JLC DFM asks\n*	SMD spacing, same side, mm, outermost pad tip to tip or body edge\n	to edge: 0201/0402 with each other 0.15; other 0201/0402/0603/0805\n	pairs 0.18; chip–1206 0.25; 1206–1206 0.35; chip to SOT 0.2,\n	SOP/TSSOP 0.4, QFP/LQFP 0.5, QFN 1.0; SOT–SOT, SOP–SOT 0.4; SOP–SOP\n	0.5; QFN–anything, QFP–SOT 1.0; QFP–QFP, QFP–SOP 1.25; (est.)\n	WSON/USON/DFN/Y1 = QFN, TSSOP = SOP, D1/D2 (SMF), D3 (SOD-123), FL1\n	= 1206 chip, J1 and SW1/SW2 ≥0.5 from everything\n*	Where it bites: U18, U20–U22 caps, ILIM resistor, 1 Ω damper ≥1.0;\n	U19 CC 5.1 kΩ resistors and FL1 ≥1.0; U1 VDD_SOC, VPLL, I/O, VANA,\n	VREFH caps and Z-filter 100 Ω / 47 pF ≥0.5 from lead tips; mux\n	pin-24 1 µF / 100 nF and neighbouring cell RC ≥0.4 from lead tips;\n	M601Z 100 nF ≥1.0, at an array cell radial on a cell axis, centre\n	≥≈2.8 mm from cell centre (est.), within §5 axis limits; tenth\n	M601Z on L4 ≤2 mm from LDO-A's pad (§5), ≥1.0 from U22 pads; cell\n	RC 0201/0402/0201 ≥0.15 apart; no rule between L1 Hall SOT-23s and\n	L4 cell parts; check by courtyards or custom DRC rule, else by hand\n	before JLC DFM (§13)\n*	Silk: line ≥0.15 mm, text ≥1.0 mm high (width:height ≈1:6), pad to\n	silk ≥0.15 mm (Board Setup in §4); stock 0.10–0.12 mm silk may\n	print faint; strip B.Silkscreen: TIRAMISU, Rev (= board-ID code),\n	date, strip refs, polarity marks (D5/D6 cathode at pad 1), FIT ONE\n	beside R17/R18 (VIO_ADC), R20/R21 (VANA, FB1), R22/R23 (VREFH), JLC\n	order number (JLCJLCJLCJLC, §13); array sensor and cell RC refs\n	hidden or on Fab\n*	Rework sites iron-reachable, silk-labelled, not crowded by test-pad\n	courtyards, tall parts or via fields: R17/R18, R20/R21, R22/R23\n	(0603) side by side, never both fitted, DNP R18/R21/R23 pin 1\n	copper fully routed to 3V3D; R295/R296 (0402 DNP) across each FL1\n	winding (§9); R301 (0402 DNP, 1 kΩ 3V3D to LDO-A EN, bring-up\n	only); R303 (EN pull-down 10 kΩ 0201, fallback 4.7 kΩ or 2.2 kΩ) ≥1\n	mm to neighbours (est.); R301 and R303 both beside TP18; C612 (0402\n	DNP, 22 nF) beside R342 on Y4P_RAW\n*	More rework sites: R309 (LDO-A bottom feedback, 0402) 20.5 kΩ\n	fallback; R294 (USBVBUS top, 0402) 1.00 kΩ fallback; R293 (eFuse\n	ILIM 22.0 kΩ 0402) 33 kΩ option, Kelvin route to U18 GND kept, room\n	for an iron; C341 (LDO-D feed-forward 22 nF 0402 across R304) 47 nF\n	fallback if >40 µC at attach; R341 (XTALO 0 Ω 0402) reachable in\n	the ≤5 mm crystal loop (§8); R226/R227 board-ID divider (0402);\n	R298–R300 (LDO-A input 1 Ω 0603) 2.2–4.7 Ω each\n*	D5/D6: ≤2 reflows (peak 260 °C, 10 s); if L4 reflows first or order\n	unknown, no hot-air or reflow rework on or next to them (any\n	hot-air pass near them counts as a reflow); iron only, once per\n	LED, ≤300 °C, ≤3 s, ≤25 W; never touch or force the hot lens, no\n	board bending at the LEDs; no ultrasonic cleaning (IPA or ethanol\n	wipe or ≤1 min soak); loose spares floor life 7 days after bag\n	opened at ≤30 °C / 60 %RH, else bake 60 °C 24 h (reel) or 105 °C 1\n	h (bulk)\n*	Y1, FL1 ≤3 reflows each; FL1 rework by hot air, iron once as last\n	resort (preheat board 150 °C, 20 W, tip ≤1.0 mm, ≤350 °C, 4–5 s),\n	never touch the ceramic core; all MLCCs: preheat within 130 °C of\n	tip temperature, iron ≤350 °C, ≤20 W, tip ≈1 mm, ≤3 s per joint,\n	solder ≤½ chip thickness, never touch the ceramic body"
+		(exclude_from_sim no)
+		(at 738.5 167.142 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "664781f6-461f-4835-84c4-b4f205077e5f")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
 		)
 	)
 	(embedded_fonts no)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 167.64 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "3e2a7869-8a40-494e-a27f-8ec0fc00d2f4")
-		(property "Reference" "H1"
-			(at 170.18 45.085 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 170.18 47.625 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
-			(at 167.64 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; corner (-87.5, -66.25)"
-			(at 167.64 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "tiramisu-prod-pcb"
-				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
-					(reference "H1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 185.42 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "34c490f9-c35e-4b33-971a-6a94db61560f")
-		(property "Reference" "H2"
-			(at 187.96 45.085 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 187.96 47.625 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
-			(at 185.42 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; corner (+91.5, -66.25)"
-			(at 185.42 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "tiramisu-prod-pcb"
-				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
-					(reference "H2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 203.2 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "c7b23dec-b8fb-4c0a-94b1-9bbc9345651c")
-		(property "Reference" "H3"
-			(at 205.74 45.085 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 205.74 47.625 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
-			(at 203.2 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; corner (-87.5, +81.75)"
-			(at 203.2 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "tiramisu-prod-pcb"
-				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 220.98 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "e5a7ab0d-d494-4ff5-a673-59308cdfc759")
-		(property "Reference" "H4"
-			(at 223.52 45.085 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 223.52 47.625 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
-			(at 220.98 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; corner (+91.5, +81.75)"
-			(at 220.98 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "tiramisu-prod-pcb"
-				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 238.76 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "01a5ae6c-0d9e-417e-8769-ea5f00f66819")
-		(property "Reference" "H5"
-			(at 241.3 45.085 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 241.3 47.625 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
-			(at 238.76 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; bottom middle (4.25, -66.25)"
-			(at 238.76 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "tiramisu-prod-pcb"
-				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
-					(reference "H5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 167.64 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "b4bbfd79-172c-4e8c-9293-d250b4fec557")
-		(property "Reference" "H6"
-			(at 170.18 60.325 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 170.18 62.865 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
-			(at 167.64 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; top middle (4.25, +81.75), beside USB-C"
-			(at 167.64 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "tiramisu-prod-pcb"
-				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
-					(reference "H6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 185.42 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "f5d75383-31c9-486e-8725-1d3da2f6fdb0")
-		(property "Reference" "H7"
-			(at 187.96 60.325 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 187.96 62.865 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
-			(at 185.42 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 185.42 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; left middle (-87.5, -8.5)"
-			(at 185.42 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "tiramisu-prod-pcb"
-				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
-					(reference "H7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 203.2 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "987576e2-5089-4443-a125-25f4d8856651")
-		(property "Reference" "H8"
-			(at 205.74 60.325 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M3"
-			(at 205.74 62.865 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "tiramisu-footprints:MountingHole_3.2mm_M3_NPTH_KeepOut7mm"
-			(at 203.2 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 203.2 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; right middle (+91.5, -8.5)"
-			(at 203.2 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "tiramisu-prod-pcb"
-				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
-					(reference "H8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 220.98 60.96 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files no)
-		(dnp no)
-		(uuid "3f74fcd6-8758-4fd0-aaea-ae6cb72e3ff7")
-		(property "Reference" "H9"
-			(at 223.52 60.325 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "M2"
-			(at 223.52 62.865 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "tiramisu-footprints:MountingHole_2.2mm_M2_NPTH_KeepOut5mm"
-			(at 220.98 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" ""
-			(at 220.98 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "Mounting hole, non-plated, nylon/acetal screw; centre support, cell centre (4.25, -8.5)"
-			(at 220.98 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "tiramisu-prod-pcb"
-				(path "/bd2a675c-ae05-474a-93e7-edcce2196b8c"
-					(reference "H9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(text "Mounting holes (spec section 8, Developer 2026-11-24): 8 edge holes + 1 centre support, all non-plated.\nNylon or acetal screws; unplated-brass inserts only at the edge; nothing metal under the array.\nH1-H8: M3, hole 3.2 mm, copper keep-out 7 mm. H9: M2 cheese head, hole 2.2 mm, keep-out 5 mm.\nPositions (board mm): H1 (-87.5,-66.25)  H2 (91.5,-66.25)  H3 (-87.5,81.75)  H4 (91.5,81.75)\nH5 (4.25,-66.25)  H6 (4.25,81.75) beside USB-C  H7 (-87.5,-8.5)  H8 (91.5,-8.5)  H9 (4.25,-8.5)"
-		(exclude_from_sim no)
-		(at 160.02 31.75 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3803ae27-cc85-4ba8-8f93-580ab50bca57")
-	)
 )

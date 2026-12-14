@@ -456,7 +456,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -467,7 +467,7 @@
 					)
 				)
 			)
-			(property "Description" ""
+			(property "Description" "Linear Hall sensor, 2 mV/Gs, 50% VCC quiescent output, SOT23-3L"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -581,97 +581,97 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Multiplexer 2 Sensors\nY0C - Y15C"
+	(text "Multiplexer 2 Sensors Y0C - Y15C"
 		(exclude_from_sim no)
-		(at 879.475 20.955 0)
+		(at 593.09 19.812 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "122ab60c-0f59-4050-8e2e-6d07e35e1271")
 	)
-	(text "Multiplexer 9 Sensors\nY0J - Y15J"
+	(text "Multiplexer 9 Sensors Y0J - Y15J"
 		(exclude_from_sim no)
-		(at 589.915 409.575 0)
+		(at 303.53 408.432 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "124de6ac-791b-4c7a-9535-404c3e5f4c16")
 	)
-	(text "Multiplexer 3 Sensors\nY0D - Y15D"
+	(text "Multiplexer 3 Sensors Y0D - Y15D"
 		(exclude_from_sim no)
-		(at 1169.035 20.955 0)
+		(at 882.65 19.812 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "213c432e-30b1-4145-b22a-7a2a2a9affdb")
 	)
-	(text "Multiplexer 1 Sensors\nY0B - Y15B"
+	(text "Multiplexer 1 Sensors Y0B - Y15B"
 		(exclude_from_sim no)
-		(at 589.915 20.955 0)
+		(at 303.53 19.812 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "307c577c-46e9-4914-9d73-ae1c32a94448")
 	)
-	(text "Multiplexer 10 Sensors\nY0K - Y15K"
+	(text "Multiplexer 10 Sensors Y0K - Y15K"
 		(exclude_from_sim no)
-		(at 879.475 409.575 0)
+		(at 593.09 408.432 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "4f4e3d9d-8783-4257-bb34-fe220f3756c4")
 	)
-	(text "Multiplexer 12 Sensors\nY0M - Y15M"
+	(text "Multiplexer 12 Sensors Y0M - Y15M"
 		(exclude_from_sim no)
-		(at 300.355 603.885 0)
+		(at 12.7 602.742 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "5e5fc6da-bf1a-4b57-9587-ca182a13c8b8")
 	)
-	(text "Multiplexer 0 Sensors\nY0A - Y15A"
+	(text "Multiplexer 0 Sensors Y0A - Y15A"
 		(exclude_from_sim no)
-		(at 13.462 20.828 0)
+		(at 12.7 19.812 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 3.81 3.81)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
@@ -679,129 +679,129 @@
 		)
 		(uuid "6ea821d7-b9ab-44c8-85af-f1c6557225d5")
 	)
-	(text "Multiplexer 4 Sensors\nY0E - Y15E"
+	(text "Multiplexer 4 Sensors Y0E - Y15E"
 		(exclude_from_sim no)
-		(at 300.355 215.265 0)
+		(at 12.7 214.122 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "752e43e3-1dca-47f4-9498-2ab4f9230fca")
 	)
-	(text "Multiplexer 8 Sensors\nY0I - Y15I"
+	(text "Multiplexer 8 Sensors Y0I - Y15I"
 		(exclude_from_sim no)
-		(at 300.355 409.575 0)
+		(at 12.7 408.432 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "849870d0-7b99-4b51-8c0b-9d28900af6e0")
 	)
-	(text "Multiplexer 15 Sensors\nY0P - Y3P, Y5P - Y7P (Y4P = GND ref)"
+	(text "Multiplexer 15 Sensors Y0P - Y3P, Y5P - Y7P (Y4P = GND ref)"
 		(exclude_from_sim no)
-		(at 1169.035 603.885 0)
+		(at 882.65 602.742 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "b5db3243-30ca-441e-a257-2b7b63da7fda")
 	)
-	(text "Multiplexer 13 Sensors\nY0N - Y15N"
+	(text "Multiplexer 13 Sensors Y0N - Y15N"
 		(exclude_from_sim no)
-		(at 589.915 603.885 0)
+		(at 303.53 602.742 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "b6ed1dda-c3ab-4210-93a6-c22243325d5b")
 	)
-	(text "Multiplexer 7 Sensors\nY0H - Y15H"
+	(text "Multiplexer 7 Sensors Y0H - Y15H"
 		(exclude_from_sim no)
-		(at 1169.035 215.265 0)
+		(at 882.65 214.122 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "bed55466-f47f-48d3-9bbe-063aca1b3629")
 	)
-	(text "Multiplexer 14 Sensors\nY0O - Y15O"
+	(text "Multiplexer 14 Sensors Y0O - Y15O"
 		(exclude_from_sim no)
-		(at 879.475 603.885 0)
+		(at 593.09 602.742 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d3769d12-d9ee-4bdd-bcc3-b2f747f5a374")
 	)
-	(text "Multiplexer 6 Sensors\nY0G - Y15G"
+	(text "Multiplexer 6 Sensors Y0G - Y15G"
 		(exclude_from_sim no)
-		(at 879.475 215.265 0)
+		(at 593.09 214.122 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "d5549e8a-98e2-4c93-8956-70d234e453c7")
 	)
-	(text "Multiplexer 5 Sensors\nY0F - Y15F"
+	(text "Multiplexer 5 Sensors Y0F - Y15F"
 		(exclude_from_sim no)
-		(at 589.915 215.265 0)
+		(at 303.53 214.122 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "da2e0b72-f5b7-468b-bb68-0b63df22375e")
 	)
-	(text "Multiplexer 11 Sensors\nY0L - Y15L"
+	(text "Multiplexer 11 Sensors Y0L - Y15L"
 		(exclude_from_sim no)
-		(at 1169.035 409.575 0)
+		(at 882.65 408.432 0)
 		(effects
 			(font
 				(face "Arial")
-				(size 2.286 2.286)
+				(size 6.35 6.35)
 				(bold yes)
 				(color 0 0 0 1)
 			)
-			(justify right)
+			(justify left)
 		)
 		(uuid "e7408e9d-358c-43a5-84a4-05261a6e4a43")
 	)
@@ -5071,7 +5071,7 @@
 	)
 	(polyline
 		(pts
-			(xy 12.7 207.01) (xy 1170.94 207.01)
+			(xy 12 207.01) (xy 1177 207.01)
 		)
 		(stroke
 			(width 0.508)
@@ -8352,7 +8352,7 @@
 	)
 	(polyline
 		(pts
-			(xy 881.38 12.7) (xy 881.38 828.675)
+			(xy 881.38 12) (xy 881.38 828.99)
 		)
 		(stroke
 			(width 0.508)
@@ -13243,7 +13243,7 @@
 	)
 	(polyline
 		(pts
-			(xy 12.7 595.63) (xy 1170.94 595.63)
+			(xy 12 595.63) (xy 1177 595.63)
 		)
 		(stroke
 			(width 0.508)
@@ -13614,7 +13614,7 @@
 	)
 	(polyline
 		(pts
-			(xy 302.26 12.7) (xy 302.26 828.675)
+			(xy 302.26 12) (xy 302.26 828.99)
 		)
 		(stroke
 			(width 0.508)
@@ -20475,7 +20475,7 @@
 	)
 	(polyline
 		(pts
-			(xy 591.82 12.7) (xy 591.82 828.675)
+			(xy 591.82 12) (xy 591.82 828.99)
 		)
 		(stroke
 			(width 0.508)
@@ -21976,7 +21976,7 @@
 	)
 	(polyline
 		(pts
-			(xy 12.7 401.32) (xy 1170.94 401.32)
+			(xy 12 401.32) (xy 1177 401.32)
 		)
 		(stroke
 			(width 0.508)
@@ -43308,7 +43308,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -44013,7 +44013,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -44389,7 +44389,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -44901,7 +44901,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -45466,7 +45466,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -45605,7 +45605,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -45823,7 +45823,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -46700,7 +46700,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -47346,7 +47346,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -47485,7 +47485,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -47624,7 +47624,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -47840,7 +47840,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -47979,7 +47979,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -48118,7 +48118,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -48569,7 +48569,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -48785,7 +48785,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -48924,7 +48924,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -49491,7 +49491,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -49707,7 +49707,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -50274,7 +50274,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -50861,7 +50861,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -51000,7 +51000,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -52561,7 +52561,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -53071,7 +53071,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -53366,7 +53366,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -53815,7 +53815,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -54226,7 +54226,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -54521,7 +54521,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -54660,7 +54660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -55304,7 +55304,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -55520,7 +55520,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -56166,7 +56166,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -56676,7 +56676,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -57050,7 +57050,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -57931,7 +57931,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -58147,7 +58147,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -59746,7 +59746,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -59885,7 +59885,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -60180,7 +60180,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -60319,7 +60319,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -60458,7 +60458,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -60810,7 +60810,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -61026,7 +61026,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -61378,7 +61378,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -61671,7 +61671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -62984,7 +62984,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -63492,7 +63492,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -63789,7 +63789,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -64005,7 +64005,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -64280,7 +64280,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -64632,7 +64632,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -64986,7 +64986,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -65553,7 +65553,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -66061,7 +66061,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -66628,7 +66628,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -67061,7 +67061,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -67200,7 +67200,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -67475,7 +67475,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -67614,7 +67614,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -68939,7 +68939,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -69427,7 +69427,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -69566,7 +69566,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -69861,7 +69861,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -70136,7 +70136,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -70352,7 +70352,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -70785,7 +70785,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -71137,7 +71137,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -71761,7 +71761,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -71900,7 +71900,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -72039,7 +72039,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -72411,7 +72411,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -72860,7 +72860,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -72999,7 +72999,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -73582,7 +73582,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -73721,7 +73721,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -74016,7 +74016,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -74467,7 +74467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -74685,7 +74685,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -75175,7 +75175,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -75545,7 +75545,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -75763,7 +75763,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -75902,7 +75902,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -76197,7 +76197,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -76472,7 +76472,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -76611,7 +76611,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -76750,7 +76750,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -77996,7 +77996,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -78348,7 +78348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -78933,7 +78933,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -79636,7 +79636,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -80359,7 +80359,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -80577,7 +80577,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -80716,7 +80716,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -80934,7 +80934,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -81363,7 +81363,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -81717,7 +81717,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -81856,7 +81856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -81995,7 +81995,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -83109,7 +83109,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -83733,7 +83733,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -84239,7 +84239,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -84609,7 +84609,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -84904,7 +84904,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -85122,7 +85122,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -86173,7 +86173,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -86878,7 +86878,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -87309,7 +87309,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -87525,7 +87525,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -88520,7 +88520,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -88659,7 +88659,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -88875,7 +88875,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -89014,7 +89014,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -89232,7 +89232,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -90071,7 +90071,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -90368,7 +90368,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -90878,7 +90878,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -91524,7 +91524,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -91955,7 +91955,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -92737,7 +92737,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -92876,7 +92876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -94422,7 +94422,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -96350,7 +96350,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -96779,7 +96779,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -97289,7 +97289,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -97505,7 +97505,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -97644,7 +97644,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -97862,7 +97862,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -98001,7 +98001,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -98140,7 +98140,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -98279,7 +98279,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -98418,7 +98418,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -99825,7 +99825,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -100041,7 +100041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -100571,7 +100571,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -100710,7 +100710,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -101898,7 +101898,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -102193,7 +102193,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -102740,7 +102740,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -102879,7 +102879,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -103097,7 +103097,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -103451,7 +103451,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -103590,7 +103590,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -104352,7 +104352,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -104994,7 +104994,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -105425,7 +105425,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -105777,7 +105777,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -105993,7 +105993,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -106211,7 +106211,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -106350,7 +106350,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -106996,7 +106996,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -107135,7 +107135,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -107351,7 +107351,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -107920,7 +107920,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -108215,7 +108215,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -108512,7 +108512,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -109097,7 +109097,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -109451,7 +109451,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -109590,7 +109590,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -110021,7 +110021,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -111936,7 +111936,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -112211,7 +112211,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -112587,7 +112587,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -113036,7 +113036,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -113175,7 +113175,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -113685,7 +113685,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -113824,7 +113824,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -114723,7 +114723,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -114941,7 +114941,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -115293,7 +115293,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -115858,7 +115858,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -116678,7 +116678,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -116817,7 +116817,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -117092,7 +117092,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -117308,7 +117308,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -117660,7 +117660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -117876,7 +117876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -118015,7 +118015,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -118464,7 +118464,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -118682,7 +118682,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -119308,7 +119308,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -119719,7 +119719,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -120130,7 +120130,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -120484,7 +120484,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -120996,7 +120996,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -121504,7 +121504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -121779,7 +121779,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -122190,7 +122190,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -122329,7 +122329,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -122624,7 +122624,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -123209,7 +123209,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 476.25 0)
 			(hide yes)
 			(show_name no)
@@ -123583,7 +123583,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -123722,7 +123722,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -123861,7 +123861,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -125010,7 +125010,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -125226,7 +125226,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -125657,7 +125657,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -126090,7 +126090,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -126501,7 +126501,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 186.69 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -127149,7 +127149,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -127424,7 +127424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -128068,7 +128068,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -128501,7 +128501,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -129011,7 +129011,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -129714,7 +129714,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -130516,7 +130516,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -130927,7 +130927,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -131066,7 +131066,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 628.65 0)
 			(hide yes)
 			(show_name no)
@@ -131205,7 +131205,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -131774,7 +131774,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -131992,7 +131992,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -132208,7 +132208,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -133008,7 +133008,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -133224,7 +133224,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -133578,7 +133578,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -133717,7 +133717,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -133856,7 +133856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -134577,7 +134577,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -135359,7 +135359,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -136005,7 +136005,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -136965,7 +136965,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -138234,7 +138234,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -138920,7 +138920,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 697.23 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -139136,7 +139136,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -140015,7 +140015,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 834.39 518.16 0)
 			(hide yes)
 			(show_name no)
@@ -140231,7 +140231,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 49.53 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -141398,7 +141398,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -142123,7 +142123,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 323.85 0)
 			(hide yes)
 			(show_name no)
@@ -142477,7 +142477,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -142908,7 +142908,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 365.76 0)
 			(hide yes)
 			(show_name no)
@@ -143552,7 +143552,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -144119,7 +144119,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -144258,7 +144258,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 918.21 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -145058,7 +145058,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 339.09 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -145353,7 +145353,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 765.81 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -145628,7 +145628,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 476.25 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -145903,7 +145903,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 628.65 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -146178,7 +146178,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -146317,7 +146317,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1123.95 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -146671,7 +146671,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -146810,7 +146810,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 712.47 0)
 			(hide yes)
 			(show_name no)
@@ -147103,7 +147103,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 118.11 754.38 0)
 			(hide yes)
 			(show_name no)
@@ -147688,7 +147688,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 986.79 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -147827,7 +147827,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 1055.37 670.56 0)
 			(hide yes)
 			(show_name no)
@@ -148043,7 +148043,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 544.83 560.07 0)
 			(hide yes)
 			(show_name no)
@@ -148182,7 +148182,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -148767,7 +148767,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 255.27 434.34 0)
 			(hide yes)
 			(show_name no)
@@ -149042,7 +149042,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.semiment.com/UploadFiles/6747/SC4702_CN.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../datasheets/HSENSOR_DS_SC4702SO.pdf"
 			(at 407.67 628.65 0)
 			(hide yes)
 			(show_name no)

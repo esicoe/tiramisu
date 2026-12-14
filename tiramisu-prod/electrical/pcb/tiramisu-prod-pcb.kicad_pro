@@ -538,7 +538,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "..\\manufacturing\\${PROJECTNAME}-bom.csv",
+    "bom_export_filename": "..\\..\\manufacturing\\power-pcb\\power-pcb-kicad-bom.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",

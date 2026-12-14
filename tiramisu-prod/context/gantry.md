@@ -66,7 +66,7 @@ Core items, whatever the final design:
 | Klipper board with TMC2209 drivers, 5–6 axes (e.g. a BTT Octopus-class board) | Quiet, finely interpolated microsteps; X, Y, lift, tilt, flip | [ ] |
 | 1–2 more small steppers | Tilt and flip | [ ] |
 | Raspberry Pi Pico ×2 | The timing hub (edge stamps, SYNC marker pulses, BOOT1 sequencing), plus a spare | [ ] |
-| 4-channel digital isolator | The rig's control lines, powered from the tablet's 3V3D (E§12) | [ ] |
+| 4-channel digital isolator | The rig's control lines. Its tablet side is powered by the rig, not the tablet (E§12, 2026-11-25): release SYNC and BOOT1 before VBUS goes off, and put series resistors in the cable | [ ] |
 | Fast photogates | Latency truth on the spin arm | [ ] |
 | Motor and driver for the spin arm (5 m/s at 25–55 mm radius), polycarbonate guard | Spin tests; a flung magnet is dangerous | [ ] |
 | 2020 aluminium extrusion, brackets | Frame | [ ] |
